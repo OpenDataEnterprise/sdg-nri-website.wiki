@@ -12,11 +12,15 @@ Under _Data_, select _Resources_, then select any record for an overview.
 
 There are two primary items to note for resources.
 
+### Publishing a resource
+
 First, the API is set to **only** return resources that have their `publish` field set to `true`. This means that in order for a resource to display on the website, this field **must** be set to `true`.
 
 The resulting field should appear like this for a published resource:
 
 ![](images/guide-admin-ui-publish.png)
+
+### Setting a featured image
 
 The second item to note is being able to set a featured image. When editing a resource, if an image is already set, select the image. Otherwise, select the field labeled `Image URL` that says _Upload a file_.
 
