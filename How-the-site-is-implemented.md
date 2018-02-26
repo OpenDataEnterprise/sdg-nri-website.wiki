@@ -13,3 +13,9 @@ Directories and files that are **not** prefixed with an underscore (such as `_pa
 Vue uses modularized functionality through what are called _components_. Each component is a self-contained module that is inserted into the page when the JavaScript loads.
 
 The Vue components are currently implemented as [_single-file components_](https://vuejs.org/v2/guide/single-file-components.html). The files containing the components and their templates should be located under `_app/vue`.
+
+### Why was it done this way?
+
+While the templating markup and JavaScript for the components is held within the component files, the styling has been left to the Sass system in Jekyll for coherence.
+
+Originally, the component templates were implemented as includes (i.e. under `_include`) in order to keep everything managed by Jekyll and prevent the fragmentation of templating into multiple systems. However, in the end, the templates were moved to single-file component files to keep them from unnecessarily cluttering the page markup, among other concerns.
