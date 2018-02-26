@@ -1,6 +1,10 @@
 To access the admin panel, log in at [Forest](https://app.forestadmin.com).
 
-Once you're logged into the admin panel, select _Data_ in the sidebar. This should take give you a view of the configured data tables.
+Once you're logged into the admin panel, select _Data_ in the sidebar.
+
+![](images/guide-admin-ui-access-data.png)
+
+This should take give you a view of the configured data tables.
 
 ## Managing resources
 
@@ -12,7 +16,7 @@ First, the API is set to only return resources that have their `publish` field s
 
 The resulting field should appear like this:
 
-**img_placeholder**
+![](images/guide-admin-ui-publish.png)
 
 The second item to note is being able to set a featured image. When editing a resource, if an image is already set, select the image. Otherwise, select the field labeled `Image URL` that says _Upload a file_.
 
@@ -20,12 +24,12 @@ Once a file has been selected for upload, it is uploaded to Amazon S3 using the 
 
 ## Managing submissions
 
-**img_placeholder**
-
 In the list of tables, select _Submissions_. If you're looking specifically for unreviewed submissions, select _Unreviewed_ under _Submissions_.
 
-Select any entry to activate the overview for that record.
+![](images/guide-admin-ui-submissions.png)
 
-**img_placeholder**
+Select any entry to activate the overview for that record. In the upper-right corner, there should be an _Edit_ button that allows you to edit any fields that have not been marked _read-only_.
 
-In the upper-right corner, there should be an _Edit_ button that allows you to edit any fields that have not been marked _read-only_. Currently, resources still need to be marked for publication separately, so be sure to do that first before marking a submission as _Accepted_.
+![](images/guide-admin-ui-edit.png)
+
+Currently, resources still need to be marked for publication separately, so be sure to do that first before marking a submission as _Accepted_.
