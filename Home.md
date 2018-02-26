@@ -6,3 +6,4 @@
 * [How the forms work](How-the-forms-work)
 
 ## For administrators
+* [Using Forest admin panel](Using-forest-admin-panel)
