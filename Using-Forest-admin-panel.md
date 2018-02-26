@@ -12,7 +12,7 @@ First, the API is set to only return resources that have their `publish` field s
 
 The resulting field should appear like this:
 
-**img_placehodler**
+**img_placeholder**
 
 The second item to note is being able to set a featured image. When editing a resource, if an image is already set, select the image. Otherwise, select the field labeled `Image URL` that says _Upload a file_.
 
