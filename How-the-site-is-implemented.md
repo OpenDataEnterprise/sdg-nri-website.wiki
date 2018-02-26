@@ -1,5 +1,3 @@
-## How the Site is Implemented
-
 The website is primarily built using Jekyll and Vue. Although not a first choice, the API is implemented in JavaScript (using [Express](https://expressjs.com/)) in order to unify the application API with the Forest Admin API and prevent the need for maintaining multiple API systems.
 
 ### How Jekyll is used
