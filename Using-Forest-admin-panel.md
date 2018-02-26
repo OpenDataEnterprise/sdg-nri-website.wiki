@@ -22,7 +22,7 @@ The resulting field should appear like this for a published resource:
 
 ### Setting a featured image
 
-The second item to note is being able to set a featured image. When editing a resource, if an image is already set, select the image. Otherwise, select the field labeled `Image URL` that says _Upload a file_.
+The second item to note is being able to set a featured image. When editing a resource, if an image is already set, simply select the image to bring up the file selection interface. Otherwise, select the field labeled `Image URL` that says _Upload a file_.
 
 Once a file has been selected for upload, it is uploaded to Amazon S3 using the resource's UUID as its filename.
 
