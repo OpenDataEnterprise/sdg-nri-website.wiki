@@ -16,6 +16,6 @@ The Vue components are currently implemented as [_single-file components_](https
 
 ### Why was it done this way?
 
-While the templating markup and JavaScript for the components is held within the component files, the styling has been left to the Sass system in Jekyll for coherence.
+While the templating markup and JavaScript for the components is held within the component files, the styling has been left to the Sass system in Jekyll for the purposes of maintenance coherence.
 
 Originally, the component templates were implemented as includes (i.e. under `_include`) in order to keep everything managed by Jekyll and prevent the fragmentation of templating into multiple systems. However, in the end, the templates were moved to single-file component files to keep them from unnecessarily cluttering the page markup, among other concerns.
