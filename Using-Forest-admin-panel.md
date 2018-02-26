@@ -4,7 +4,7 @@ Once you're logged into the admin panel, select _Data_ in the sidebar.
 
 ![](images/guide-admin-ui-access-data.png)
 
-This should take give you a view of the configured data tables.
+This should give you a view of the configured data tables.
 
 ## Managing resources
 
