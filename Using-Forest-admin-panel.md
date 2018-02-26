@@ -8,13 +8,13 @@ This should give you a view of the configured data tables.
 
 ## Managing resources
 
-In the list of tables under _Data_, select _Resources_, then select any entry to activate the overview for that record.
+Under _Data_, select _Resources_, then select any record for an overview.
 
-There are two primary items to note.
+There are two primary items to note for resources.
 
-First, the API is set to only return resources that have their `publish` field set to `true`. This means, in order for a resource to display on the website, this field must be set to `true`.
+First, the API is set to **only** return resources that have their `publish` field set to `true`. This means that in order for a resource to display on the website, this field **must** be set to `true`.
 
-The resulting field should appear like this:
+The resulting field should appear like this for a published resource:
 
 ![](images/guide-admin-ui-publish.png)
 
