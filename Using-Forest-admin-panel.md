@@ -1,0 +1,31 @@
+To access the admin panel, log in at [Forest](https://app.forestadmin.com).
+
+Once you're logged into the admin panel, select _Data_ in the sidebar. This should take give you a view of the configured data tables.
+
+## Managing resources
+
+In the list of tables under _Data_, select _Resources_, then select any entry to activate the overview for that record.
+
+There are two primary items to note.
+
+First, the API is set to only return resources that have their `publish` field set to `true`. This means, in order for a resource to display on the website, this field must be set to `true`.
+
+The resulting field should appear like this:
+
+**img_placehodler**
+
+The second item to note is being able to set a featured image. When editing a resource, if an image is already set, select the image. Otherwise, select the field labeled `Image URL` that says _Upload a file_.
+
+Once a file has been selected for upload, it is uploaded to Amazon S3 using the resource's UUID as its filename.
+
+## Managing submissions
+
+**img_placeholder**
+
+In the list of tables, select _Submissions_. If you're looking specifically for unreviewed submissions, select _Unreviewed_ under _Submissions_.
+
+Select any entry to activate the overview for that record.
+
+**img_placeholder**
+
+In the upper-right corner, there should be an _Edit_ button that allows you to edit any fields that have not been marked _read-only_. Currently, resources still need to be marked for publication separately, so be sure to do that first before marking a submission as _Accepted_.
