@@ -18,7 +18,7 @@ You can either write content directly with the rich-text editor, or you can edit
 
 In the rich-text editor, if you make a text selection, a format editing bar should appear above.
 
-**img_placeholder**
+![](images/forestry-ui-formatting-bar.png)
 
 ### Previewing and managing changes
 
