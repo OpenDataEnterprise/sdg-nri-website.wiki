@@ -7,3 +7,5 @@
 
 ## For administrators
 * [Using Forest admin panel](Using-forest-admin-panel)
+* [Managing page content](Managing-page-content)
+* [About topic pages](About-topic-pages)
