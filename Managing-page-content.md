@@ -8,7 +8,7 @@ After logging into Forestry, the main dashboard should appear with the SDG NRI w
 
 In the navigation sidebar, you should be able to see the directory of pages under _Content_ > _Pages_.
 
-**img_placeholder**
+![](images/forestry-ui-sidebar-pages.png)
 
 From there, you should be able to view the `_pages` directory. Click on a page to enter the editing interface for that page.
 
@@ -24,15 +24,13 @@ In the rich-text editor, if you make a text selection, a format editing bar shou
 
 You can generate a preview with the changes you've made by clicking on the preview (eye) icon in the upper-right corner of the editor.
 
-**img_placeholder**
-
 You can discard unsaved changes by selecting the document status indicator above in the editor.
 
-**img_placeholder**
+![](images/forestry-ui-editor-view.png)
 
 In order to finalize and commit your changes, select the _Publish_ button.
 
-**img_placeholder**
+![](images/forestry-ui-publish.png)
 
 ### Front matter
 
