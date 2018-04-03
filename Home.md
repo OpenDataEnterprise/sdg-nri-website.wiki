@@ -1,10 +1,18 @@
 # SDG NRI Website Wiki
 
 ## Technical Documentation
+
+### SDG National Reporting Initiative
+
 * [Project Architecture Overview](Project-Architecture-Overview)
+
+### Website
+
 * [Website Jekyll Overview](Website-Jekyll-Overview)
 * [Website Build Process](Website-Build-Process)
 * [Website File and Directory Organization](Website-File-and-Directory-Organization)
+
+### API
 
 ## For developers
 * [How the site is implemented](How-the-site-is-implemented)
