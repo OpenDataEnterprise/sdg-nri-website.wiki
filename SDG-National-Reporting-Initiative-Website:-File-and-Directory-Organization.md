@@ -17,6 +17,12 @@ All directory paths given relative to the root directory of the project reposito
 * All of the general scripts should be located under `_app/scripts`.
 * Vue single file components should be located under `_app/vue`.
 
+## Data Files
+
+Currently, [data files](https://jekyllrb.com/docs/datafiles/) are used to populate topic lists and the country selection dropdown lists in the site.
+
+* Data files should be located under `_data`.
+
 ## Configurations
 
 * Jekyll configuration YAML files should reside under the root directory and begin with `_config`.
