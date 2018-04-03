@@ -24,6 +24,10 @@ The internal API (application programming interface) that powers the website is 
 
 [Forest](https://www.forestadmin.com/) is used to provide an administrative dashboard for managing data within the PostgreSQL database.
 
+## Netlify
+
+[Netlify](https://www.netlify.com/) is used to host the website and its assets, as well as handle the automated build and deployment process for the website.
+
 ## AWS (Amazon Web Services)
 
 A number of services from AWS are utilized to provide the necessary infrastructure for the website.
