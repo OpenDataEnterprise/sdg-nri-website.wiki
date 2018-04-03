@@ -25,7 +25,15 @@ For example, it's common to have a page head section as an insert and a page foo
 
 ## Templates
 
-Typically located in the `_layouts` directory, templates provide a standard structure into which both includes and page content can be injected. Page files usually have a template defined in their front matter.
+Typically located in the `_layouts` directory, templates provide a standard structure into which both includes and page content can be injected.
+
+Templates should have a special [Liquid](https://shopify.github.io/liquid/) templating tag `{{ content }}` where any page using the template is inserted into.
+
+## Pages
+
+Page files are a little more flexible and nebulously defined in Jekyll. As outlined in the _Template_ section, pages operate within the context of templates similar to how an _include_ would act. Page files usually have a template defined in their front matter.
+
+For the SDG National Reporting Initiative website, any pages not expected in the root directory (i.e. `index.html` and `404.html`) should be located within the `_pages` directory.
 
 ## Jekyll Builds
 
