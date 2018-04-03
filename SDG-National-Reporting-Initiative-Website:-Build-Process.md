@@ -50,13 +50,13 @@ Resulting build artifacts should output to `assets/css`.
 
 Resulting build artifacts should output to `assets/js`.
 
-### Jekyll
+## Jekyll
 
 Jekyll will take all page files and resolve any templates or includes to generate finished pages under the `_site` directory.
 
 Any directory not beginning with an underscore `_` will be unprocessed by Jenkins and moved directly to the `_site` directory, along with its contents, such as `assets`.
 
-### Configuration
+## Configuration Files
 
 Configurations to be used with webpack in compiling the JavaScript should be in `_app/config` (e.g. `_app/config/development.js`).
 
