@@ -31,7 +31,9 @@ Templates should have a special [Liquid](https://shopify.github.io/liquid/) temp
 
 ## Pages
 
-Page files are a little more flexible and nebulously defined in Jekyll. As outlined in the _Template_ section, pages operate within the context of templates similar to how an _include_ would act. Page files usually have a template defined in their front matter.
+Page files are a little more flexible and nebulously defined in Jekyll. They can define full pages by themselves, or content to be inserted into a broader template. Pages operate with templates similarly to how _includes_ work.
+
+Page files use templates by defining a template in their front matter.
 
 For the SDG National Reporting Initiative website, any pages not expected in the root directory (i.e. `index.html` and `404.html`) should be located within the `_pages` directory.
 
