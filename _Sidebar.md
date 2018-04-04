@@ -40,18 +40,3 @@
 ## Jenkins
 
 [[Jenkins]]
-
-# Administrative Documentation
-
-## Forestry.io
-
-[[Forestry.io Interface Overview]]
-[[Forestry.io How to Manage Content]]
-[[Forestry.io Caveats and Limitations]]
-
-## Forest
-
-[[Forest Interface Overview]]
-[[Forest Collections Overview]]
-[[Forest How to Manage Data]]
-[[Forest Caveats and Limitations]]
