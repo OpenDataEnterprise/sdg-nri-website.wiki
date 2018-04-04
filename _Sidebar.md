@@ -12,7 +12,7 @@
 
 [[Website Sass Overview]]
 
-[[Website Vue Components]]
+[[Website JavaScript Overview]]
 
 [[Website Build Process]]
 
