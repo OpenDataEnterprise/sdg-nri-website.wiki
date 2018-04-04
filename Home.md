@@ -27,19 +27,6 @@
 * [API Form Handling](API-Form-Handling)
 * [API Build and Deployment](API-Build-and-Deployment)
 
-### Forestry.io
-
-* [Forestry.io Interface Overview](Forestry.io-Interface-Overview)
-* [Forestry.io How to Manage Content](Forestry.io-How-to-Manage-Content)
-* [Forestry.io Caveats and Limitations](Forestry.io-Caveats-and-Limitations)
-
-### Forest
-
-* [Forest Interface Overview](Forest-Interface-Overview)
-* [Forest Collections Overview](Forest-Collections-Overview)
-* [Forest How to Manage Data](Forest-How-to-Manage-Data)
-* [Forest Caveats and Limitations](Forest-Caveats-and-Limitations)
-
 ### Netlify
 
 * [Netlify Overview](Netlify-Overview)
@@ -55,6 +42,21 @@
 ### Jenkins
 
 * [Jenkins](Jenkins)
+
+## Administrative Documentation
+
+### Forestry.io
+
+* [Forestry.io Interface Overview](Forestry.io-Interface-Overview)
+* [Forestry.io How to Manage Content](Forestry.io-How-to-Manage-Content)
+* [Forestry.io Caveats and Limitations](Forestry.io-Caveats-and-Limitations)
+
+### Forest
+
+* [Forest Interface Overview](Forest-Interface-Overview)
+* [Forest Collections Overview](Forest-Collections-Overview)
+* [Forest How to Manage Data](Forest-How-to-Manage-Data)
+* [Forest Caveats and Limitations](Forest-Caveats-and-Limitations)
 
 # Old Documentation
 
