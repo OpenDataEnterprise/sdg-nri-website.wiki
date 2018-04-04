@@ -11,7 +11,7 @@
 * [Website Jekyll Overview](Website-Jekyll-Overview)
 * [Website Topic Pages](Website-Topic-Pages)
 * [Website Sass Overview](Website-Sass-Overview)
-* [Website Vue Components](Website-Vue-Components)
+* [Website JavaScript Overview](Website-JavaScript-Overview)
 * [Website Build Process](Website-Build-Process)
 * [Website File and Directory Organization](Website-File-and-Directory-Organization)
 
