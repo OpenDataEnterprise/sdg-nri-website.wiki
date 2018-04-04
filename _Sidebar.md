@@ -26,13 +26,13 @@
 
 ## API
 
-[[API Endpoint Overview]]
-
 [[API Implementation Overview]]
 
-[[API Form Handling]]
+[[API Endpoint Overview]]
 
 [[API Build and Deployment]]
+
+[[API Form Handling]]
 
 ## Netlify
 
