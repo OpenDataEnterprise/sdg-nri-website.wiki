@@ -2,20 +2,38 @@
 
 All directory paths given relative to the root directory of the project repository.
 
-## HTML
+## Static Assets
+
+All of the typical static assets such as images, as well as the final-built JavaScript and CSS files, should be located under the `assets` directory.
+
+### Markup (HTML)
+
+There are only a couple of layout templates in use. Most of the content will either be in the `_page` or `_include` files. If there is content on a page that is being included, the [Liquid](https://shopify.github.io/liquid/) `include` statement (e.g. `{% include some_content.html %}`) should tell you which file (under the `_include` directory) contains that content.
 
 * Page templates should be located under `_layouts`.
 * Page includes should be located under `_includes`.
 * Pages should be located under `_pages`.
 
-## Sass
+### Styling (CSS)
 
 * All of the site styles should be located under `_app/sass`.
+* Compiled CSS should be located under `assets/css`.
 
-## JavaScript
+### Scripts (JavaScript)
 
 * All of the general scripts should be located under `_app/scripts`.
 * Vue single file components should be located under `_app/vue`.
+* Compiled JavaScript should be located under `assets/js`.
+
+### Graphics and Icons
+
+Almost all of the icons used in the website were built into a custom icon font using the [Icomoon](https://icomoon.io/) app. 
+
+* Graphical assets ready for deployment should be under the `assets/img` directory.
+
+### Featured images for resources
+
+These are hosted in the configured Amazon S3 bucket.
 
 ## Data Files
 
