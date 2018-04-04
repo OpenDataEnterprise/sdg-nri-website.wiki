@@ -18,4 +18,4 @@ The single file components must be compiled into actual JavaScript, which is han
 
 ## Vuex Global Storage
 
-[Vuex](https://vuex.vuejs.org/en/intro.html) is used to provide centralized shared storage between Vue components. For this project, Vuex is primarily used for sharing resource filter state. You can find the [Vuex storage module] for this (https://vuex.vuejs.org/en/modules.html) defined in `_app/scripts/global-storage.js`.
+[Vuex](https://vuex.vuejs.org/en/intro.html) is used to provide centralized shared storage between Vue components. For this project, Vuex is primarily used for sharing resource filter state. You can find the [Vuex storage module](https://vuex.vuejs.org/en/modules.html) for this defined in `_app/scripts/global-storage.js`.
