@@ -28,7 +28,7 @@
 
 [[API Endpoint Overview]]
 
-[[API Forest Admin Panel Integration]]
+[[API Implementation Overview]]
 
 [[API Form Handling]]
 
