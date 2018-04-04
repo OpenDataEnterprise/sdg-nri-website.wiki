@@ -2,7 +2,7 @@
 
 The SDG National Reporting Initiative website uses [single file Vue.js components](https://vuejs.org/v2/guide/single-file-components.html), which define [Vue components](https://vuejs.org/v2/guide/components.html) with styling, markup, and scripting all in one self-contained file. These files should be located under `_app/vue`. The website project itself uses these files for component markup and scripting, but styling remains centralized under `_app/sass`.
 
-The single file components must be compiled into actual JavaScript, which is handled by the [vue-loader plugin](https://vue-loader.vuejs.org/en/) for [webpack](https://webpack.js.org/).
+The single file components must be compiled into actual JavaScript, which is handled by [vue-loader](https://vue-loader.vuejs.org/en/) for [webpack](https://webpack.js.org/).
 
 ## Vuex Global Storage
 
