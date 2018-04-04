@@ -7,22 +7,31 @@
 ## Website
 
 [[Website Jekyll Overview]]
+
 [[Website Topic Pages]]
+
 [[Website Sass Overview]]
+
 [[Website Vue Components]]
+
 [[Website Build Process]]
+
 [[Website File and Directory Organization]]
 
 ## Database
 
 [[Database Schema Overview]]
+
 [[Database SQL Scripts]]
 
 ## API
 
 [[API Endpoint Overview]]
+
 [[API Forest Admin Panel Integration]]
+
 [[API Form Handling]]
+
 [[API Build and Deployment]]
 
 ## Netlify
@@ -46,12 +55,17 @@
 ## Forestry.io
 
 [[Forestry.io Interface Overview]]
+
 [[Forestry.io How to Manage Content]]
+
 [[Forestry.io Caveats and Limitations]]
 
 ## Forest
 
 [[Forest Interface Overview]]
+
 [[Forest Collections Overview]]
+
 [[Forest How to Manage Data]]
+
 [[Forest Caveats and Limitations]]
