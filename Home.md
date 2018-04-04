@@ -56,7 +56,7 @@
 
 * [Jenkins](Jenkins)
 
-# Outdated
+# Old Documentation
 
 ## For developers
 * [How the site is implemented](How-the-site-is-implemented)
