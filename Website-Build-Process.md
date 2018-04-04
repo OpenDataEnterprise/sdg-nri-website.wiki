@@ -1,7 +1,7 @@
-The build process for the SDG National Reporting Initiative is managed through multiple parts. The broad overview is:
+The build process for the SDG National Reporting Initiative is managed through multiple steps. The broadest steps consist of:
 
-1. Process assets via a combination of [npm scripts](https://docs.npmjs.com/misc/scripts) and [Webpack](https://webpack.js.org/).
-2. Build pages via [Jekyll](https://jekyllrb.com/).
+1. Processing assets via a combination of [npm scripts](https://docs.npmjs.com/misc/scripts) and [Webpack](https://webpack.js.org/).
+2. Building pages via [Jekyll](https://jekyllrb.com/).
 
 ## npm scripts
 
