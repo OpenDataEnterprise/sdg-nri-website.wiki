@@ -1,5 +1,3 @@
-# File and Directory Organization
-
 All directory paths given relative to the root directory of the project repository.
 
 ## Static Assets
