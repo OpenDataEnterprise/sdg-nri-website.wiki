@@ -4,6 +4,7 @@
 
 ### SDG National Reporting Initiative
 
+* [Getting Started](Getting-Started)
 * [Project Architecture Overview](Project-Architecture-Overview)
 
 ### Website
