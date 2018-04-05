@@ -2,6 +2,8 @@
 
 ## SDG National Reporting Initiative
 
+[[Getting Started]]
+
 [[Project Architecture Overview]]
 
 ## Website
