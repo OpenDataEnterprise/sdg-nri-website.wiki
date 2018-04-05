@@ -37,6 +37,8 @@ A number of services from AWS are utilized to provide the necessary infrastructu
 * [Amazon S3 (Simple Storage Service)](https://aws.amazon.com/s3/) provides file storage for assets such as images, build artifacts, and configuration files.
 * [Amazon SES (Simple Email Service)](https://aws.amazon.com/ses/) provides automated e-mail functionality. This is used to forward data from contact forms processed by the internal API to a collection address.
 
+For more detailed information, please see the [AWS Overview](AWS-Overview) section.
+
 ## Ansible
 
 [Ansible](https://www.ansible.com/) is used to automate server provisioning. This eliminates the manual effort required to replicate or restore technical infrastructure.
