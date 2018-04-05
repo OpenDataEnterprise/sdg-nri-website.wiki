@@ -1,5 +1,11 @@
-[Netlify](https://www.netlify.com/) is a static site hosting service that offers many additional conveniences such as domain management with one-click HTTPS security, automated builds, and deployment previews. More details can be learned through the [official Netlify documentation](https://www.netlify.com/docs/).
+[Netlify](https://www.netlify.com/) is a static site hosting service that offers many convenience features. More details can be learned through the [official Netlify documentation](https://www.netlify.com/docs/).
 
 The [SDG National Reporting Initiative Website repository](https://github.com/OpenDataEnterprise/sdg-nri-website) notifies Netlify when an update has occurred, which triggers an automated build. Netlify then runs a build as configured while also automatically detecting and resolving specified platform dependencies.
 
-For example, when a commit to the `master` branch is detected, Netlify pulls down the code from the `master` branch, installs the dependencies, then proceeds to run the configured command `yarn run build:production`.
+## Production
+
+The production site at `www.sdgreporting.org` is hosted via Netlify. When a commit to the `master` branch is detected, Netlify pulls down the code from the `master` branch, installs the dependencies, then proceeds to run `yarn run build:production`.
+
+## Staging
+
+The staging site at `staging.sdgreporting.org` is also hosted via Netlify and configured to listen for changes to the `develop` branch.
