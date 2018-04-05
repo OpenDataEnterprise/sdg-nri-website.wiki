@@ -4,7 +4,11 @@ The [SDG National Reporting Initiative Website repository](https://github.com/Op
 
 ## Production
 
-The production site at `www.sdgreporting.org` is hosted via Netlify. When a commit to the `master` branch is detected, Netlify pulls down the code from the `master` branch, installs the dependencies, then proceeds to run `yarn run build:production`.
+The production site at `www.sdgreporting.org` is hosted via Netlify and configured to listen to changes to the `master` branch. When a commit to the `master` branch is detected, Netlify performs the following:
+
+* Pulls down the code from the `master` branch
+* Installs dependencies
+* Runs `yarn run build:production`
 
 ## Staging
 
