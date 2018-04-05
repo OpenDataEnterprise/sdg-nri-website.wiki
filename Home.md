@@ -4,9 +4,9 @@
 
 ### SDG National Reporting Initiative
 
+* [Project Architecture Overview](Project-Architecture-Overview)
 * [Technical Requirements](Technical-Requirements)
 * [Getting Started](Getting-Started)
-* [Project Architecture Overview](Project-Architecture-Overview)
 
 ### Website
 
