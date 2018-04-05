@@ -26,6 +26,7 @@
 
 * [API Implementation Overview](API-Implementation-Overview)
 * [API Endpoint Overview](API-Endpoint-Overview)
+* [API Configuration](API-Configuration)
 * [API Build and Deployment](API-Build-and-Deployment)
 * [API Form Handling](API-Form-Handling)
 
