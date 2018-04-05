@@ -9,6 +9,7 @@ The production site at `www.sdgreporting.org` is hosted via Netlify and configur
 * Pulls down the code from the `master` branch
 * Installs dependencies
 * Runs `yarn run build:production`
+* Deploys the finished site
 
 ## Staging
 
