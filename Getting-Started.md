@@ -4,13 +4,6 @@
 1. In a command-line terminal, navigate to the repository's root directory and use [Bundler](https://bundler.io/) to install the Ruby dependencies by running `bundle install`.
 1. Once Bundler is finished installing dependencies, you can run a local web server simply by running `bundle exec jekyll serve --config _config.yml,_config-development.yml`. The `--config` flag allows you to specify a comma-separated list of configuration YAML files to use with the application. In this case, `_config.yml` is the default configuration, and `config-development.yml` holds environment-specific configurations (e.g. the root URL of the API to use).
 
-## SDG National Reporting Initiative API
-
-1. Clone the [`sdg-nri-api`](https://github.com/OpenDataEnterprise/sdg-nri-api.git) repository.
-1. In a command-line terminal, navigate to the repository's root directory and use npm or Yarn to install the Node.js dependencies by running `npm install` or `yarn install`.
-1. In the repository's root directory, there should be a file named `.env.example`. Copy this file into a file named `.env` in the same directory, and fill out the environment variable values. The most relevant values for development are those that configure the PostgreSQL connection.
-1. Once the dependencies are finished installing and you have configured the application, you can start a local API server by running `node ./bin/www`.
-
 ## PostgreSQL
 
 There are many different ways to set up a production PostgreSQL server depending on the platforms you are using. This section will only cover setting up a local database server for development purposes on the most common platforms.
@@ -41,7 +34,9 @@ After the list of packages has been updated, you should be able to install Postg
 $ sudo apt install postgres-10
 ```
 
-The APT installation should set up the PostgreSQL service to automatically start and stop with your system, as well as set up a basic administrative user. To test that the default setup has been properly initialized, run the following commands:
+The APT installation should set up the PostgreSQL service to automatically start and stop with your system, as well as set up a basic administrative user.
+
+To test that the default setup has been properly initialized, run the following commands:
 
 ```
 $ sudo su postgres
@@ -49,10 +44,51 @@ $ sudo su postgres
 # psql
 ```
 
-You should now be logged into the PostgreSQL command line client and see the following prompt:
+For further instructions, please see the section below, **Changing Default `postgres` User Password**.
+
+### Mac OS X
+
+Please ensure that you have [Homebrew](https://brew.sh/) installed. With Homebrew, installing PostgreSQL is as easy as running the following command in a terminal:
+
+```
+brew install postgresql
+```
+
+If PostgreSQL installs without a hitch, you can use the following command to set the service to automatically start up with your system:
+
+```
+pg_ctl -D /usr/local/var/postgres start && brew services start postgresql
+```
+
+You can check the installed version through `postgres -V`.
+
+Start the PostgreSQL command line client by running:
+
+```
+psql postgres
+```
+
+For further instructions, please see the section below, **Changing Default `postgres` User Password**.
+
+### Changing Default `postgres` User Password
+
+If you are properly logged in to the PostgreSQL command line client, you should see the following prompt:
 
 ```
 postgres=#
 ```
 
-If this is not the case, your installation may not have succeeded. If you 
+If this is not the case, your installation may not have succeeded. If you do see the prompt, change the default `postgres` administrator account password through the following command:
+
+```
+postgres=# \password postgres
+```
+
+Since this is for development purposes, we will skip setting up multiple users and permissions, but once the password has been set, you should be ready to configure the SDG National Reporting Initiative API.
+
+## SDG National Reporting Initiative API
+
+1. Clone the [`sdg-nri-api`](https://github.com/OpenDataEnterprise/sdg-nri-api.git) repository.
+1. In a command-line terminal, navigate to the repository's root directory and use npm or Yarn to install the Node.js dependencies by running `npm install` or `yarn install`.
+1. In the repository's root directory, there should be a file named `.env.example`. Copy this file into a file named `.env` in the same directory, and fill out the environment variable values. The most relevant values for development are those that configure the PostgreSQL connection.
+1. Once the dependencies are finished installing and you have configured the application, you can start a local API server by running `node ./bin/www`.
