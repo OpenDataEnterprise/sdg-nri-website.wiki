@@ -8,10 +8,10 @@ For further information on PostgreSQL environment variables, please see the [off
 * `PGHOST`: This is the address of the PostgreSQL server you wish to connect to. For local development servers, this is often `localhost` by default.
 * `PGPORT`: This is the listening port of the PostgreSQL server you wish to connect to. For all PostgreSQL servers with default configurations, this should be the common value `5432`.
 * `PGDATABASE`: This is the name of the database you wish to connect to. Please refer to the [official PostgreSQL documentation](https://www.postgresql.org/docs/10/static/ddl-schemas.html) for a description of _database_ versus _schema_ in PostgreSQL.
-* `PGSSLMODE`: 
-* `SSL_DATABASE`: 
-* `FOREST_AUTH_SECRET`: The authentication secret to be used when communicating with Forest.
-* `FOREST_ENV_SECRET`: The authentication secret that identifies the project environment (in Forest) the API is running on.
+* `PGSSLMODE`: This sets whether or not to attempt SSL connections. For local development servers, this will most likely be `disable`.
+* `FOREST_AUTH_SECRET`: The authentication secret to be used when communicating with Forest. If you are not using Forest, please set to a random value.
+* `FOREST_ENV_SECRET`: The authentication secret that identifies the project environment (in Forest) the API is running on. If you are not using Forest, please set to a random value; _the API will complain on startup, but the warning can be ignored_.
+* `SSL_DATABASE`: This specifies to Forest whether an SSL connection should be used. If you are not using Forest, just set to `false`.
 * `DATABASE_SCHEMA`: This is the PostgreSQL schema that the API should be configured to use. For this project, the default should be `sdg`.
 * `AWS_ACCESS_KEY_ID`: This is the AWS Access Key ID for the IAM user.
 * `AWS_SECRET_ACCESS_KEY`: This is the AWS Secret Access Key for the IAM user.
