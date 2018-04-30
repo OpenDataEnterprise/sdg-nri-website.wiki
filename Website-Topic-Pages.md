@@ -1,21 +1,31 @@
-The files in the `topic` directory should be fairly straightforward to edit. The content in the file for each topic page is injected into the configured template when Jekyll rebuilds the site.
+The files under `_pages/topic` contain the description content for each topic, which is injected by Jeykll into the topic page template.
 
-There are a few front matter items that should be in every topic page:
+There are a few front matter items that should be defined for every topic page:
 
 - `layout`
 - `permalink`
+- `title`
 - `topic-tag`
+- `show-resources`
 
-## Layout
+## `layout`
 
-The value of `layout` determines the template under which this page's content is rendered. This should currently be `resources-topic`.
+The value of `layout` determines the template under which this page's content is rendered. This should specifically be set to the topic page layout.
 
-## Permalink
+## `permalink`
 
 This value specifies the relative URL path the page should be available under.
 
-The navigation sidebar in the current `resources-topic` layout is designed to link each topic to a corresponding page under `/topic/{{ topic.tag }}`, where the `topic.tag` is the unique tag for the topic.
+The navigation sidebar on topic pages links each topic to a corresponding page under the `/topic/` URL path.
 
-## Topic tag
+## `title`
 
-This value lets Jekyll know which topic this page should be associated with. This is currently used for determining which topic link should be highlighted in the navigation sidebar.
+This value is fairly self-explanatory. The title should be set to value of the topic's label.
+
+## `topic-tag`
+
+This value is the the one-word tag that uniquely identifies the topic and is used for determining which link (i.e. the active topic) should be highlighted in the topic navigation sidebar.
+
+## `show-resources`
+
+This value determines whether or not the `resource-list` Vue component, which displays any topic-specific resources, should be loaded for the page.
