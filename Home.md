@@ -59,6 +59,7 @@
 * [Forest Interface Overview](Forest-Interface-Overview)
 * [Forest Collections Overview](Forest-Collections-Overview)
 * [Forest How to Manage Data](Forest-How-to-Manage-Data)
+* [Forest Reviewing Resource Submissions](Forest-Reviewing-Resource-Submissions)
 * [Forest Caveats and Limitations](Forest-Caveats-and-Limitations)
 
 # Old Documentation
