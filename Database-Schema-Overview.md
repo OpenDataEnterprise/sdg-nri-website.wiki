@@ -8,9 +8,10 @@ These tables hold the data for primary records of interest.
 
 ### Fields
 
-- uuid : UUID PRIMARY KEY DEFAULT uuid_generate_v1mc()
-- content_type_id : INTEGER REFERENCES content_type (id)
-- country_id : CHARACTER(3) REFERENCES country (iso_alpha3)
+- PRIMARY KEY (uuid)
+- uuid : UUID DEFAULT uuid_generate_v1mc()
+- content_type_id : INTEGER : REFERENCES content_type (id)
+- country_id : CHARACTER(3) : REFERENCES country (iso_alpha3)
 - title : TEXT NOT NULL
 - organization : TEXT
 - url : TEXT NOT NULL
@@ -34,10 +35,12 @@ These tables hold the data for primary records of interest.
 ### Description
 
 ### Fields
-- uuid : UUID PRIMARY KEY DEFAULT uuid_generate_v1mc()
-- resource_id : UUID REFERENCES resource (uuid)
-- status_id : INTEGER REFERENCES submission_status (id)
-- submitter_country_id : CHARACTER(3) REFERENCES country (iso_alpha3)
+
+- PRIMARY KEY (uuid)
+- uuid : UUID DEFAULT uuid_generate_v1mc()
+- resource_id : UUID : REFERENCES resource (uuid)
+- status_id : INTEGER : REFERENCES submission_status (id)
+- submitter_country_id : CHARACTER(3) : REFERENCES country (iso_alpha3)
 - submitter_name : TEXT
 - submitter_organization : TEXT
 - submitter_title : TEXT
@@ -55,7 +58,9 @@ These tables hold the data for primary records of interest.
 ### Description
 
 ### Fields
-- uuid : UUID PRIMARY KEY DEFAULT uuid_generate_v1mc()
+
+- PRIMARY KEY (uuid)
+- uuid : UUID : DEFAULT uuid_generate_v1mc()
 - title : TEXT NOT NULL
 - organization : TEXT
 - url : TEXT
@@ -73,17 +78,19 @@ These tables hold the data for primary records of interest.
 ### Description
 
 ### Fields
-- uuid UUID PRIMARY KEY DEFAULT uuid_generate_v1mc()
-- title TEXT NOT NULL
-- url TEXT
-- description TEXT
-- start_time TIMESTAMPTZ NOT NULL
-- end_time TIMESTAMPTZ
-- locations TEXT[]
-- tags TEXT[]
+
+- PRIMARY KEY (uuid)
+- uuid : UUID DEFAULT uuid_generate_v1mc()
+- title : TEXT NOT NULL
+- url : TEXT
+- description : TEXT
+- start_time : TIMESTAMPTZ NOT NULL
+- end_time : TIMESTAMPTZ
+- locations : TEXT[]
+- tags : TEXT[]
 - publish : BOOLEAN NOT NULL DEFAULT FALSE
-- created_at TIMESTAMPTZ NOT NULL DEFAULT now()
-- updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+- created_at : TIMESTAMPTZ NOT NULL DEFAULT now()
+- updated_at : TIMESTAMPTZ NOT NULL DEFAULT now()
 
 ### Notes
 
@@ -91,11 +98,56 @@ These tables hold the data for primary records of interest.
 
 These tables hold supporting metadata for the main records we're interested in.
 
-## `topic`
+## `content_type`
+
+### Description
 
 ### Fields
 
 - id : SERIAL PRIMARY KEY
+- name : TEXT NOT NULL
+
+## `country`
+
+### Description
+
+### Fields
+
+- PRIMARY KEY (iso_alpha3)
+- iso_alpha3 : CHARACTER(3)
+- region_id : CHARACTER(3) : REFERENCES region (m49)
+- income_group : TEXT
+- name : TEXT NOT NULL
+
+## `language`
+
+### Description
+
+### Fields
+
+- PRIMARY KEY (ietf_tag)
+- ietf_tag : TEXT
+- name : TEXT NOT NULL
+- label : TEXT NOT NULL
+
+## `location`
+
+### Description
+
+### Fields
+
+- PRIMARY KEY (uuid)
+- uuid : UUID DEFAULT uuid_generate_v1mc(),
+- name : TEXT NOT NULL UNIQUE
+
+## `topic`
+
+### Description
+
+### Fields
+
+- PRIMARY KEY (id)
+- id : SERIAL
 - topic : TEXT UNIQUE NOT NULL
 - path : LTREE UNIQUE NOT NULL
 - label : TEXT NOT NULL
@@ -103,27 +155,63 @@ These tables hold supporting metadata for the main records we're interested in.
 
 ## `region`
 
+### Description
+
 ### Fields
 
-m49 : CHARACTER(3) PRIMARY KEY
-path : LTREE UNIQUE NOT NULL
-name : TEXT NOT NULL
-
-## `country`
-- iso_alpha3 : CHARACTER(3) PRIMARY KEY
-- region_id : CHARACTER(3) REFERENCES sdg.region (m49)
-- income_group : TEXT
+- PRIMARY KEY (m49)
+- m49 : CHARACTER(3)
+- path : LTREE UNIQUE NOT NULL
 - name : TEXT NOT NULL
-
-## `language`
-- ietf_tag TEXT PRIMARY KEY
-- name TEXT NOT NULL
-- label TEXT NOT NULL
-
-## `content_type`
-- id SERIAL PRIMARY KEY
-- name TEXT NOT NULL
 
 # Associative Tables
 
 These tables are used to manage the many-to-many relationships between other tables.
+
+## `event_locations`
+
+### Fields
+
+- PRIMARY KEY (event_id, location_id)
+- event_id : UUID : REFERENCES event (uuid)
+- location_id : UUID : REFERENCES location (uuid)
+
+## `resource_content_types`
+
+### Fields
+
+- PRIMARY KEY (resource_id, content_type_id)
+- resource_id : UUID : REFERENCES resource (uuid)
+- content_type_id : INTEGER : REFERENCES content_type (id)
+
+## `resource_countries`
+
+### Fields
+
+- PRIMARY KEY (resource_id, country_id)
+- resource_id : UUID : REFERENCES resource (uuid)
+- country_id : CHARACTER(3) : REFERENCES country (iso_alpha3)
+
+## `resource_languages`
+
+### Fields
+
+- PRIMARY KEY (resource_id, language_id)
+- resource_id : UUID : REFERENCES resource (uuid)
+- language_id : TEXT : REFERENCES language (ietf_tag)
+
+## `resource_tags`
+
+### Fields
+
+- PRIMARY KEY (resource_id, tag_id)
+- resource_id : UUID : REFERENCES resource (uuid)
+- tag_id : UUID : REFERENCES tag (uuid)
+
+## `resource_topics`
+
+### Fields
+
+- PRIMARY KEY (topic_id, resource_id)
+- resource_id : UUID : REFERENCES resource (uuid)
+- topic_id : INTEGER : REFERENCES topic (id)
