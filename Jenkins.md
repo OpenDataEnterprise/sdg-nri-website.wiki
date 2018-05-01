@@ -1,1 +1,29 @@
-To be completed . . .
+# Introduction
+
+Jenkins is used to automatically deploy production changes to the API and also run periodic automated tasks such as backing up the database.
+
+# Jobs Overview
+
+## `jenkins-backup`
+
+This job backs up Jenkins itself by packing existing configurations and a list of plugins into an archive (gzipped tarball), then uploading the archive to the configured Amazon S3 bucket.
+
+These archives are meant to be used in case the Jenkins server needs to be restored, which should be handled via the Ansible playbook written for this task.
+
+## `jenkins-sync-system-clock`
+
+This job periodically keeps the production server clock in sync to prevent some minor - but annoying - complications.
+
+## `sdg-nri-api-build-production`
+
+This job listens for changes to the `master` branch of the Github repository of the API. When a commit is detected, the latest code is retrieved from Github, appropriate configurations are downloaded, listed dependencies are installed, and then the resulting application is archived and uploaded to Amazon S3.
+
+After the job is finished, it will automatically trigger `sdg-nri-api-deploy-production`, which is detailed below.
+
+## `sdg-nri-api-deploy-production`
+
+This job retrieves the latest API build from Amazon S3 and deploys it to the configured production server.
+
+## `sdg-nri-db-backup`
+
+This job periodically backs up the project database to Amazon S3 by uploading an archived SQL dump. These backups are meant to provide backups in situations where the Amazon RDS snapshots may not be an option.
