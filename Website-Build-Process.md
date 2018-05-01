@@ -3,6 +3,12 @@ The build process for the SDG National Reporting Initiative can be broken down i
 1. Processing assets via a combination of [npm scripts](https://docs.npmjs.com/misc/scripts) and [Webpack](https://webpack.js.org/).
 2. Building pages via [Jekyll](https://jekyllrb.com/).
 
+## Configuration Files
+
+Configurations to be used with webpack in compiling the JavaScript should be in `_app/config` (e.g. `_app/config/development.js`).
+
+Configurations to be used with Jekyll in building pages should be placed in the project root directory and begin with `_config` (e.g. `config-development.yml`).
+
 ## npm scripts
 
 All of the npm scripts are defined in `package.json` under the project root directory. A number of them are environment-specific and are configured to execute commands in a chained manner, including invoking a Jekyll build. You can use either npm or [Yarn](https://yarnpkg.com/en/) to run the npm scripts.
@@ -21,7 +27,39 @@ One mechanism to understand about npm scripts is the convention of pre and post 
 
 > Pre and post commands with matching names will be run for those as well (e.g. `premyscript`, `myscript`, `postmyscript`).
 
-As an example, to kick off a production build, you can use the command `yarn run build:production`. This first runs the `prebuild:production` script, then the `build:production` script.
+As an example, to kick off a development build, you can run either `npm run build:development` or `yarn run build:development` depending on which package manager you're using. This first runs the `prebuild:development` script before running the `build:development` script.
+
+## Build Commands
+
+### Development
+
+To build the website for a development (typically local) environment, run either:
+- `npm run build:development`
+- `yarn run build:development`
+
+### Staging
+
+To build the website for a staging environment, run either:
+- `npm run build:staging`
+- `yarn run build:staging`
+
+### Production
+
+To build the website for a staging environment, run either:
+- `npm run build:production`
+- `yarn run build:production`
+
+### Tips for Development
+
+You can have local processes watch and rebuild your development environment as you make changes. This makes it more convenient to develop as you won't have to manually trigger the rebuild process every time.
+
+To watch for changes to both the CSS and JavaScript when developing locally, run:
+
+`yarn run compile-sass --watch & yarn run compile-js:development --watch`
+
+Then to run a Jekyll server that automatically rebuilds the site when it detects changes, run:
+
+`bundle exec jekyll serve --config=_config.yml,_config-development.yml`
 
 ## Processing Images
 
@@ -55,9 +93,3 @@ Resulting build artifacts should output to `assets/js`.
 Jekyll will take all page files and resolve any templates or includes to generate finished pages under the `_site` directory.
 
 Any directory not beginning with an underscore `_` will be unprocessed by Jenkins and moved directly to the `_site` directory, along with its contents, such as `assets`.
-
-## Configuration Files
-
-Configurations to be used with webpack in compiling the JavaScript should be in `_app/config` (e.g. `_app/config/development.js`).
-
-Configurations to be used with Jekyll in building pages should be placed in the project root directory and begin with `_config` (e.g. `config-development.yml`).
