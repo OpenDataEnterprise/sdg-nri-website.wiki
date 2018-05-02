@@ -88,4 +88,4 @@ This operation is more technical. The production configuration `.env` file for t
 
 In order to edit the configuration, it will need to be downloaded, edited, and reuploaded to the same location. Once the `.env` file has been updated in Amazon S3, the production API will need to be redeployed.
 
-Please refer to the Jenkins documentation on manually starting a production build and deployment.
+Please refer to the [Jenkins documentation](Jenkins) on manually starting a production build and deployment.
