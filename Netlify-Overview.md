@@ -13,4 +13,9 @@ The production site at `www.sdgreporting.org` is hosted via Netlify and configur
 
 ## Staging
 
-The staging site at `staging.sdgreporting.org` is also hosted via Netlify and configured to listen for changes to the `develop` branch.
+The staging site at `staging.sdgreporting.org` is also hosted via Netlify and configured to listen for changes to the `develop` branch. The process is similar to the production website. When a commit to the `develop` branch is detected, Netlify performs the following:
+
+* Pulls down the code from the `develop` branch
+* Installs dependencies
+* Runs yarn run build:staging
+* Deploys the finished site
