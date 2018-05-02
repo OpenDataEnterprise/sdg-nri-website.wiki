@@ -35,7 +35,7 @@ The repositories that will need to be transferred are as follows:
 
 ### Transferring AWS Account
 
-With AWS, all of the assets concerning the UN SDG National Reporting Initiative have been split off into their own self-contained account. In order to transfer ownership of this account, a case needs to be opened in the AWS Support Center. More details can be found in [the official documentation](https://aws.amazon.com/premiumsupport/knowledge-center/transfer-aws-account/).
+All of the AWS assets concerning the UN SDG National Reporting Initiative are held in a dedicated account. In order to transfer ownership of this account, a case needs to be opened in the AWS Support Center. More details can be found in [the official documentation](https://aws.amazon.com/premiumsupport/knowledge-center/transfer-aws-account/).
 
 ## Transferring Netlify Account
 
