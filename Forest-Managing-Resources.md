@@ -18,11 +18,21 @@ To edit a record, you must be in its `Details` view. You can then select the `Ed
 
 Some of the resource fields use data linked to other tables. These relationships are managed under `Related Data` in the `Details` view.
 
+![](images/forest-ui-related-data.jpg)
+
 As an example, we will associate some languages with a resource. Under `Related Data`, select `Languages`. If there are no languages associated with the record, it should say that there are no languages yet. In the upper-right corner, select the button with the plus sign, which should then display a context menu with the option `Add existing language`.
+
+**Important Note:** It is very unlikely you will want to select `Create new . . .`. This will not create a new new entry under the current record, but will create a new record for the table you're trying to relate. For example, if you were to select `Create new language`, you would be adding to the list of languages available to the project, **not** the list of languages associated with the record you are editing.
+
+![](images/forest-ui-add-related.jpg)
 
 When you select `Add existing language`, a search field should appear. Begin typing the name of the language you would like to associate and Forest should automatically begin searching the list of languages and presenting you with any matched options.
 
+![](images/forest-ui-add-existing.jpg)
+
 When you notice the option you want to select, select the option and then select the `Add` button in the lower-right corner. The language should then appear in the list of languages associated with the resource.
+
+![](images/forest-ui-related-list.jpg)
 
 If you are unsure of the language you want, or the option you wanted does not appear in the drop-down menu, you may check the `Languages` table to see which options exist.
 

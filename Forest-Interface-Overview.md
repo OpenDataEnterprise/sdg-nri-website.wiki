@@ -18,7 +18,15 @@ To access the data tables, select `Data` from the expanded menu on the left-hand
 
 ![](images/forest-ui-sidebar-data.jpg)
 
-This should give you a view of the configured data tables.
+This should give you a view of the configured data tables. Records for each table are returned in pages, with a maximum number of records per page. You can navigate between pages through the control in the lower-right corner.
+
+![](images/forest-ui-pagination-control.jpg)
+
+The search bar at the top also allows you to more directly search for a particular record, or create a filter on the current table.
+
+### Creating new records
+
+
 
 ## Editing the interface
 
@@ -43,3 +51,11 @@ When the layout editor is active, you will frequently see an orange cog icon. Se
 All data from tables will be returned in pages. The number of records per page can be configured in the layout editor for the table view, via the records-per-page indicator in the bottom-right corner of the screen.
 
 ![](/images/forest-ui-layout-editor.jpg)
+
+### Adding segments
+
+A segment in Forest is essentially a filtered view on a table. Segments are purely a convenience so that you don't have to recreate filters you may have to use often.
+
+To create a segment, activate the layout editor and select the orange cog icon for the table you wish to edit. When the table settings appear, select `Segments`, then `New Segment`.
+
+Once you have defined the filter for the segment, the segment should appear as an option under the name of the table the segment belongs to.
