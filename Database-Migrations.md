@@ -1,6 +1,8 @@
 ## Overview
 
-This project uses [`pg-migrator`](https://www.npmjs.com/package/pg-migrator) as a lightweight tool to manage schema migrations for PostgreSQL. The official documentation goes into greater detail about how to write migration scripts. All of the migration scripts simply use SQL - there's no special syntax required.
+This project uses [`pg-migrator`](https://www.npmjs.com/package/pg-migrator) as a lightweight tool to manage schema migrations for PostgreSQL.
+
+The official documentation goes into greater detail about how to use `pg-migrator` and write migration scripts. All of the migration scripts simply use SQL - there's no special syntax required.
 
 **Important Note:** All changes to the project database schema should be managed via `pg-migrator` and migration scripts. **DO NOT EDIT THE PRODUCTION SCHEMA DIRECTLY.**
 
