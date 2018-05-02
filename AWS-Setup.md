@@ -1,5 +1,7 @@
 # Setup Overview
 
+The setup for the project is fairly straightforward and simple, with an intentional eye toward minimizing the amount of services utilized.
+
 - ## EC2 (Elastic Compute Cloud)
 
     The UN SDG National Reporting Initiative's API is hosted through EC2.
