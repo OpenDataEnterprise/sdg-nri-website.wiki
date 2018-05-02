@@ -50,7 +50,7 @@ When the layout editor is active, you will frequently see an orange cog icon. Se
 
 All data from tables will be returned in pages. The number of records per page can be configured in the layout editor for the table view, via the records-per-page indicator in the bottom-right corner of the screen.
 
-![](/images/forest-ui-layout-editor.jpg)
+![](images/forest-ui-layout-editor.jpg)
 
 ### Adding segments
 
