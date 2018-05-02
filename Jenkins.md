@@ -16,7 +16,12 @@ This job periodically keeps the production server clock in sync to prevent some 
 
 ## `sdg-nri-api-build-production`
 
-This job listens for changes to the `master` branch of the Github repository of the API. When a commit is detected, the latest code is retrieved from Github, appropriate configurations are downloaded, listed dependencies are installed, and then the resulting application is archived and uploaded to Amazon S3.
+This job listens for changes to the `master` branch of the Github repository of the API. When a commit is detected:
+
+- The latest code is retrieved from Github.
+- The appropriate configurations (i.e. `.env`) are downloaded.
+- Listed dependencies are installed (`yarn install`)
+- The resulting application is archived and uploaded to Amazon S3.
 
 After the job is finished, it will automatically trigger `sdg-nri-api-deploy-production`, which is detailed below.
 
@@ -31,6 +36,13 @@ Select `sdg-nri-api-build-production` from the main Jenkins dashboard. From the 
 ## `sdg-nri-api-deploy-production`
 
 This job retrieves the configured API build from Amazon S3 and deploys it to the configured production server.
+
+- Connects to production server via SSH.
+- Downloads the configured build archive.
+- Unpacks the build to the proper deployment location.
+- Runs schema migrations to keep schema up-to-date.
+- Refreshes the necessary servers.
+- Cleans up the downloaded build archive.
 
 ### Manually Starting Deployments
 
