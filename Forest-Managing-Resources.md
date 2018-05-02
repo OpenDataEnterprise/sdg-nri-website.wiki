@@ -1,0 +1,41 @@
+# Introduction
+
+## Editing resources
+
+We will use the process for editing a resource record as an example. You should be able to view all resources under `Data` > `Resources`.
+
+![](images/forest-ui-resources.jpg)
+
+To see more details about a particular resource, select the record from the table view. This should open up the `Details` view.
+
+![](images/forest-ui-resource-details.jpg)
+
+To edit a record, you must be in its `Details` view. You can then select the `Edit` button from the upper-right corner to enter the editing interface. From there, you may edit any fields that are not marked as read-only.
+
+![](images/forest-ui-edit-record.jpg)
+
+## Adding Related Data
+
+Some of the resource fields use data linked to other tables. These relationships are managed under `Related Data` in the `Details` view.
+
+As an example, we will associate some languages with a resource. Under `Related Data`, select `Languages`. If there are no languages associated with the record, it should say that there are no languages yet. In the upper-right corner, select the button with the plus sign, which should then display a context menu with the option `Add existing language`.
+
+When you select `Add existing language`, a search field should appear. Begin typing the name of the language you would like to associate and Forest should automatically begin searching the list of languages and presenting you with any matched options.
+
+When you notice the option you want to select, select the option and then select the `Add` button in the lower-right corner. The language should then appear in the list of languages associated with the resource.
+
+If you are unsure of the language you want, or the option you wanted does not appear in the drop-down menu, you may check the `Languages` table to see which options exist.
+
+## Publishing resources
+
+For certain types of data (i.e. resources, news items, and events), the API is set to **only** return resources that have their `publish` field set to `true`. This means that in order for a resource, news item, or event to display on the website, its `publish` field **must** be set to `true`.
+
+The resulting value for the `publish` field should appear like this:
+
+![](images/forest-ui-publish.jpg)
+
+## Setting a featured image
+
+When editing a resource, select the field labeled `Image URL`. If an image is already set, simply select the image to bring up the file upload interface. Otherwise, select the blank box that says `Upload a file`.
+
+Once a file has been selected for upload, it is uploaded to Amazon S3 using the resource's UUID as its filename.
