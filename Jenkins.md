@@ -26,7 +26,7 @@ In case you've made a change to the API that is not tracked by the repository, s
 
 Select `sdg-nri-api-build-production` from the main Jenkins dashboard. From the job management screen, select `Build with Parameters` from the left-hand side. This should bring up a list of parameters you may edit, but all of the parameters for this build job should have working defaults. Select the `Build` button to start a new build.
 
-![](/images/jenkins-ui-manual-build.jpg)
+![](images/jenkins-ui-manual-build.jpg)
 
 ## `sdg-nri-api-deploy-production`
 
@@ -36,7 +36,7 @@ This job retrieves the configured API build from Amazon S3 and deploys it to the
 
 If you need to manually start a production deployment, the process is similar to manually starting a build as detailed above. The primary caveat when selecting `Build with Parameters` for deployments is that you will have to provide the Amazon S3 path and filename of the build archive to deploy (normally, when this job is run from the `sdg-nri-api-build-production` job, the necessary parameters are automatically passed in).
 
-![](/images/jenkins-ui-manual-deployment.jpg)
+![](images/jenkins-ui-manual-deployment.jpg)
 
 ## `sdg-nri-db-backup`
 
