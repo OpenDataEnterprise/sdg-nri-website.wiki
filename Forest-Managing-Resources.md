@@ -36,6 +36,8 @@ The resulting value for the `publish` field should appear like this:
 
 ## Setting a featured image
 
-When editing a resource, select the field labeled `Image URL`. If an image is already set, simply select the image to bring up the file upload interface. Otherwise, select the blank box that says `Upload a file`.
+When editing a resource, select the field labeled `Image URL`. If an image is already set, simply select the image to bring up the file upload interface. Otherwise, select the blank box that says `Upload a file`, which should bring up file select controls to allow you to select an image from your computer.
+
+![](images/forest-ui-edit-record.jpg)
 
 Once a file has been selected for upload, it is uploaded to Amazon S3 using the resource's UUID as its filename.
