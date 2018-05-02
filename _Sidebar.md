@@ -26,7 +26,7 @@
 
 [[Database Schema Overview]]
 
-[[Database SQL Scripts]]
+[[Database Migrations]]
 
 ## API
 
@@ -72,6 +72,12 @@
 
 [[Forest Collections Overview]]
 
-[[Forest How to Manage Data]]
+[[Forest Managing Resources]]
+
+[[Forest Reviewing Resource Submissions]]
 
 [[Forest Caveats and Limitations]]
+
+# Transfer Documentation
+
+[[Handoff Guide]]
