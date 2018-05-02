@@ -1,4 +1,4 @@
-# SDG NRI Website Wiki
+# SDG National Reporting Initiative Project Wiki
 
 ## Technical Documentation
 
@@ -20,7 +20,7 @@
 ### Database
 
 * [Database Schema Overview](Database-Schema-Overview)
-* [Database SQL Scripts](Database-SQL-Scripts)
+* [Database Migrations](Database-Migrations)
 
 ### API
 
