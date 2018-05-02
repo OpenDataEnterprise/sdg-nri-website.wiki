@@ -1,17 +1,37 @@
 # Setup Overview
 
-## EC2 (Elastic Compute Cloud)
+- ## EC2 (Elastic Compute Cloud)
 
-The UN SDG National Reporting Initiative's API is hosted through EC2.
+    The UN SDG National Reporting Initiative's API is hosted through EC2.
 
-## RDS (Relational Database Service)
+- ## RDS (Relational Database Service)
 
-The PostgreSQL database for the UN SDG National Reporting Initiative is hosted through RDS.
+    The PostgreSQL database for the UN SDG National Reporting Initiative is hosted through RDS.
 
-## S3 (Simple Storage Service)
+- ## S3 (Simple Storage Service)
 
-S3 is used to house uploaded images, configurations used in automated builds, and automated backups.
+    S3 is used to house uploaded images, configurations used in automated builds, and automated backups.
 
-## SES (Simple Email Service)
+- ## SES (Simple Email Service)
 
-SES is used to send data from submitted forms to the proper recipients for review.
+    SES is used to send data from submitted forms to the proper recipients for review.
+
+# Security Groups
+
+There are three security groups for this project:
+
+- ### `sdg-nri-web`
+
+    This security group is for web server infrastructure hosting the API. The only ports allowed are for receiving web traffic from the outside, PostgreSQL communication from the database, and SSH from Jenkins.
+
+- ### `sdg-nri-db`
+
+    This security group is for database instances. Only the `sdg-nri-web` security group is allowed to communicate with this security group. This prevents just anyone from being able to directly connect to the database.
+
+- ### `jenkins`
+
+    This security group is for Jenkins instances. Only web traffic is allowed.
+
+# IAM Roles
+
+This project does not use IAM users, but instead relies upon IAM roles. The `sdg-nri-web` role is assigned to API instances, and any permissions policies should be attached to that role.
