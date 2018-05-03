@@ -4,7 +4,7 @@
 
 ## How it Works
 
-The scope of this section is not to provide a complete understanding of how Jekyll works, but rather how it is used for this project, for Jekyll-specific questions, you can familiarize yourself with the [official Jekyll documentation](https://jekyllrb.com/docs/home/).
+The scope of this section is not to provide a complete understanding of how Jekyll works, but rather how it is used for this project. For Jekyll-specific questions, you can familiarize yourself with the [official Jekyll documentation](https://jekyllrb.com/docs/home/).
 
 Jekyll does have a few components it uses that you should be familiar with:
 
