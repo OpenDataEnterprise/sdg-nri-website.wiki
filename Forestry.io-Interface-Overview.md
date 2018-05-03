@@ -1,1 +1,51 @@
-To be completed . . .
+# Introduction
+
+## Logging in
+
+Log in to Forestry at [https://app.forestry.io/login](https://app.forestry.io/login).
+
+Once you have successfully authenticated, you should be redirected to the site menu. Go ahead and select `www.sdgreporting.org`.
+
+![](images/forestry-ui-site-selection.jpg)
+
+## Editing pages
+
+After you have selected a site, you should land on the page directory. If not, you should be able to see the directory of pages under `Content` > `Pages` in the navigation sidebar.
+
+Select the `_pages` directory on the screen to enter the directory. The `_pages` directory is where the vast majority of the site's page content is stored. Descriptions for each topic are under the `_topic` directory.
+
+![](images/forestry-ui-pages.jpg)
+
+To begin editing, select a page and it should bring up the editor.
+
+![](images/forestry-ui-editor.jpg)
+
+### Front matter
+
+On the left side of the editor are Jekyll [_front matter_](https://learn.cloudcannon.com/jekyll/introduction-to-jekyll-front-matter/) variables. These should only need to be modified rarely, and only with care, as Jeykll uses these to understand how to construct the page.
+
+### Content editor
+
+On the right side of the editor is the content editing area. You can either write content directly with the rich-text editor, or you can edit transparently with the markup by selecting _View source_ in the upper-right corner.
+
+**Important Note:** Unfortunately, the templating and markup in the pages cannot easily be completely abstracted away. It is helpful to understand the content in the [Jekyll Overview](Jekyll-Overview) page. Because of this, it is also recommended that you edit content in "View source" mode, as it allows you better insight into how your content should display.
+
+### Formatting
+
+In the rich-text editor, when you select any text, a formatting context menu should appear.
+
+![](images/forestry-ui-formatting-bar.jpg)
+
+### Previewing and managing changes
+
+You can generate a preview with the changes you've made by clicking on the preview (eye) icon in the upper-right corner of the editor.
+
+You can discard unsaved changes by selecting the document status indicator above in the editor.
+
+![](images/forestry-ui-editor-view.png)
+
+### Saving changes
+
+In order to finalize and commit your changes, select the `Publish` button.
+
+This will commit your changes to GitHub and trigger any automated builds.

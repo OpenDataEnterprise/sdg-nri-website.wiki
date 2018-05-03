@@ -51,7 +51,6 @@
 ### Forestry.io
 
 * [Forestry.io Interface Overview](Forestry.io-Interface-Overview)
-* [Forestry.io How to Manage Content](Forestry.io-How-to-Manage-Content)
 * [Forestry.io Caveats and Limitations](Forestry.io-Caveats-and-Limitations)
 
 ### Forest
