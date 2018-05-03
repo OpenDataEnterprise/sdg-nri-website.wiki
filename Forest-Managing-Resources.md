@@ -22,7 +22,7 @@ Some of the resource fields use data linked to other tables. These relationships
 
 As an example, we will associate some languages with a resource. Under `Related Data`, select `Languages`. If there are no languages associated with the record, it should say that there are no languages yet. In the upper-right corner, select the button with the plus sign, which should then display a context menu with the option `Add existing language`.
 
-**Important Note:** It is very unlikely you will want to select `Create new . . .`. This will not create a new new entry under the current record, but will create a new record for the table you're trying to relate. For example, if you were to select `Create new language`, you would be adding to the list of languages available to the project, **not** the list of languages associated with the record you are editing.
+**Important Note:** It is very unlikely you will want to select `Create new . . .`. This will not create a new entry under the current record, but will create a new record for the table you're trying to relate. For example, if you were to select `Create new language`, you would be adding to the list of languages available to the project, **not** the list of languages associated with the record you are editing.
 
 ![](images/forest-ui-add-related.jpg)
 
