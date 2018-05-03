@@ -18,7 +18,7 @@ These are the main collections you will interact with and manage.
 
 - ## Events
 
-    These are relevant events occurring to national reporting of UN Sustainable Development Goals.
+    These are relevant events occurring related to national reporting of UN Sustainable Development Goals.
 
 # Metadata Collections
 
