@@ -2,20 +2,22 @@
 
 ## Transferring Repositories and Accounts
 
-When handing off the project to another maintainer, these are the following services which need to be accounted for:
+When handing off the project to another organization, these are the following steps that need to be taken:
 
-- DNS
-- GitHub
-- Amazon Web Services
-- Netlify
-- Forest
-- Forestry
+- Transfer domain registration and DNS records
+- Transfer ownership of repositories across GitHub organizations
+- Transfer Amazon Web Services account ownership
+- Transfer Netlify account ownership
+- Transfer Forest account ownership
+- Transfer Forestry account ownership
+- Verify new email domain for AWS SES
+- Update API configurations
 
 ### Transferring Domain Registration
 
-The `sdgreporting.org` domain will need to be transferred to the registrar of the new maintainer. The process is detailed in [GoDaddy's official documentation](https://www.godaddy.com/help/transfer-domain-to-another-registrar-3560).
+The `sdgreporting.org` domain will need to be transferred to the registrar of the new organization. The process is detailed in [GoDaddy's official documentation](https://www.godaddy.com/help/transfer-domain-to-another-registrar-3560).
 
-If the new maintainer's registrar is the same (GoDaddy), you can use [this documentation instead](https://www.godaddy.com/help/move-a-domain-to-another-godaddy-account-822).
+If the new organization's registrar is the same (GoDaddy), you can use [this documentation instead](https://www.godaddy.com/help/move-a-domain-to-another-godaddy-account-822).
 
 #### Transferring DNS Records
 
@@ -23,7 +25,7 @@ In addition to the domain registration, a number of DNS records will also need t
 
 ### Transferring Repositories on GitHub
 
-The new maintainer will require a GitHub organization account. The [official GitHub documentation](https://help.github.com/articles/creating-a-new-organization-from-scratch/) details how to create a new organization.
+The new organization will require a GitHub organization account. The [official GitHub documentation](https://help.github.com/articles/creating-a-new-organization-from-scratch/) details how to create a new organization.
 
 Once you have a GitHub organization to transfer the project repositories to, you can begin the transfer process. The [official GitHub documentation](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization/) details the process of transferring repository ownership.
 
@@ -45,13 +47,13 @@ First, [authenticate with Netlify](https://app.netlify.com/). When you have auth
 
 ![](images/netlify-site-select-account-menu.jpg)
 
-Under `General` > `Profile` (which should be the first section you see), select the `Edit settings` in the `Account information` panel. From there, you should be able to edit the account details to match the new maintainer. Be very careful not to enter the wrong information here.
+Under `General` > `Profile` (which should be the first section you see), select the `Edit settings` in the `Account information` panel. From there, you should be able to edit the account details to match the new organization. Be very careful not to enter the wrong information here.
 
 ### Transferring Forest Account
 
 Forest is very flexible in its maintenance. There are no strict account credentials tied to an account, only users.
 
-To start, a new user should be created with a proper e-mail address from the new maintainer.
+To start, a new user should be created with a proper e-mail address from the new organization.
 
 First, authenticate with Forest and select the SDG National Reporting Initiative project. Then, in navigation sidebar, select `Settings` > `Teams`. This should bring up the team management screen where users can be invited via e-mail.
 
@@ -69,17 +71,17 @@ First, [authenticate with Forestry](https://app.forestry.io/login). This should 
 
 ![](images/forestry-ui-account-menu.jpg)
 
-In the `Account Details` panel, there should be a button labeled `Edit details` which opens another dropdown menu allowing you to edit various account details. From here, you can edit the account details to match the new maintainer.
+In the `Account Details` panel, there should be a button labeled `Edit details` which opens another dropdown menu allowing you to edit various account details. From here, you can edit the account details to match the new organization.
 
 ## Email Services
 
-The API uses AWS SES to send emails whenever a submitted form has been processed. AWS SES is configured to use a do-not-reply address from the odenterprise.org domain as the sender. For the new maintainer, the domain the maintainer wishes automated emails to be sent from will need to be verified with AWS SES.
+The API uses AWS SES to send emails whenever a submitted form has been processed. AWS SES is configured to use a do-not-reply address from the odenterprise.org domain as the sender. For the new organization, the domain the organization wishes automated emails to be sent from will need to be verified with AWS SES.
 
 ### Verifying a New Email Domain
 
 To use a new automated sender email address, you will have to verify the domain you wish to send from. The [official AWS documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-domain-procedure.html) details how to verify a domain with SES.
 
-### API Configuration
+### Updating the API Configuration
 
 This operation is more technical. The production configuration `.env` file for the API is held in Amazon S3 under the path `sdg-nri/api/config/production/.env`. This will need to be edited with:
 

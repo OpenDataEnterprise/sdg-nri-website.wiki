@@ -2,32 +2,32 @@ All directory paths given relative to the root directory of the project reposito
 
 ## Static Assets
 
-All of the typical static assets such as images, as well as the final-built JavaScript and CSS files, should be located under the `assets` directory.
+All of the typical static assets such as images, as well as the final-built JavaScript and CSS files, are located under the `assets` directory.
 
 ### Markup (HTML)
 
 There are only a couple of layout templates in use. Most of the content will either be in the `_page` or `_include` files. If there is content on a page that is being included, the [Liquid](https://shopify.github.io/liquid/) `include` statement (e.g. `{% include some_content.html %}`) should tell you which file (under the `_include` directory) contains that content.
 
-* Page templates should be located under `_layouts`.
-* Page includes should be located under `_includes`.
-* Pages should be located under `_pages`.
+* Page templates are located under `_layouts`.
+* Page includes are located under `_includes`.
+* Pages are located under `_pages`.
 
 ### Styling (CSS)
 
-* All of the site styles should be located under `_app/sass`.
-* Compiled CSS should be located under `assets/css`.
+* All of the site styles are located under `_app/sass`.
+* Compiled CSS files are located under `assets/css`.
 
 ### Scripts (JavaScript)
 
-* All of the general scripts should be located under `_app/scripts`.
-* Vue single file components should be located under `_app/vue`.
-* Compiled JavaScript should be located under `assets/js`.
+* All of the general scripts are located under `_app/scripts`.
+* Vue single file components are located under `_app/vue`.
+* Compiled JavaScript files are located under `assets/js`.
 
 ### Graphics and Icons
 
-Almost all of the icons used in the website were built into a custom icon font using the [Icomoon](https://icomoon.io/) app. 
+Almost all of the icons used in the website were built into a custom icon font using the [Icomoon](https://icomoon.io/) app.
 
-* Graphical assets ready for deployment should be under the `assets/img` directory.
+* Graphical assets ready for deployment are located under the `assets/img` directory.
 
 ### Featured images for resources
 
@@ -41,9 +41,9 @@ Currently, [data files](https://jekyllrb.com/docs/datafiles/) are used to popula
 
 ## Configurations
 
-* Jekyll configuration YAML files should reside under the root directory and begin with `_config`.
-* JavaScript configurations should reside under `_app/config`.
+* Jekyll configuration YAML files reside under the root directory and begin with `_config`.
+* JavaScript configurations reside under `_app/config`.
 * The [npm](https://www.npmjs.com/) scripts and packages used to prepare the site assets should be specified in `package.json` under the root directory.
-* The [Webpack](https://webpack.js.org/) configurations for preparing scripts should be under the root directory as `webpack.config.js`.
-* The Webpack configurations for preparing styles should be under the root directory as `webpack.sass.js`.
-* The use of [Autoprefixer](https://github.com/postcss/autoprefixer) is configured in the [PostCSS](https://github.com/postcss/postcss) configuration file `postcss.config.js` under the root directory.
+* The [Webpack](https://webpack.js.org/) configurations for preparing scripts are under the root directory in `webpack.config.js`.
+* The Webpack configurations for preparing styles are under the root directory in `webpack.sass.js`.
+* The [Autoprefixer](https://github.com/postcss/autoprefixer) configurations are under the root directory in the [PostCSS](https://github.com/postcss/postcss) configuration file `postcss.config.js` .

@@ -1,12 +1,12 @@
 ## Introduction
 
-[Jekyll](https://jekyllrb.com/docs/home/) is a static site generator that constructs web pages from smaller written parts. This promotes flexibility and code reuse. For the SDG National Reporting Initiative website, to keep the architecture extensible and reduce strict dependency on Jekyll, the role of Jekyll has been minimized into strictly being a page build system, with [Webpack](https://webpack.js.org/) handling the preparation of most assets.
+[Jekyll](https://jekyllrb.com/docs/home/) is a static site generator that constructs web pages from smaller written parts. This promotes flexibility and code reuse. For the SDG National Reporting Initiative website, to reduce dependency on Jekyll and keep the architecture more flexible, Jekyll is strictly being used as a page build system, with [webpack](https://webpack.js.org/) handling most of the asset preparation.
 
 ## How it Works
 
 The scope of this section is not to provide a complete understanding of how Jekyll works, but rather how it is used for this project. For Jekyll-specific questions, you can familiarize yourself with the [official Jekyll documentation](https://jekyllrb.com/docs/home/).
 
-Jekyll does have a few components it uses that you should be familiar with:
+These are some of the fundamental components that you should be aware of:
 
 * [Front Matter](https://jekyllrb.com/docs/frontmatter/)
 * [Includes](https://jekyllrb.com/docs/includes/)
@@ -15,19 +15,19 @@ Jekyll does have a few components it uses that you should be familiar with:
 
 ### Front Matter
 
-The front matter is simply the Jekyll-specific metadata you'd like to provide for any file to be processed by Jekyll. The data included here can be used by Jekyll to understand how to build the page.
+Front matter is simply Jekyll-specific metadata. When front matter is included in a file, Jekyll will use those data when processing that file. Front matter is mostly used to help Jekyll understand how to build the website pages.
 
 ### Includes
 
-Located in the `_includes` directory, includes are "snippets" that can be injected into specific locations on other pages or templates. This is useful if you have a repeated segment across multiple pages.
+Located in the `_includes` directory, _includes_ are "snippets" that can be injected into other pages or templates. This is useful if you have a section of content repeated across multiple pages.
 
-For example, it's common to have a page head section as an insert and a page footer section as another insert. Since most websites have the same head and footer structure for every page, instead of having to edit the headers and footers in every page, _only the includes need to be edited_. When Jekyll builds the pages, the changes are then reflected on every page using those includes.
+For example, since most websites have the same head and footer structure for every page, it is common to implement the page head section as an include and the footer section as another include. Instead of having to manually edit the head and footers in every page, _only the include files need to be edited_. When Jekyll builds the website, the changes are reflected on every page that uses those includes.
 
 ### Templates
 
-Typically located in the `_layouts` directory, templates provide a standard structure into which both includes and page content can be injected.
+Templates provide a standard structure into which both includes and page content can be injected. You can find templates in the `_layouts` directory.
 
-Templates should have a special [Liquid](https://shopify.github.io/liquid/) templating tag `{{ content }}` where any page using the template is inserted into.
+Each Jekyll template should contain a special templating tag `{{ content }}`. Any page that utilizes the template will have its content substituted in place of the `{{ content }}` tag.
 
 ### Pages
 

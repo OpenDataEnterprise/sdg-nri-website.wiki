@@ -34,7 +34,7 @@ These are meant to provide supporting data for resources.
 
 - ## Countries
 
-    These are the different countries that resources can be associated with. This is currently a list of UN member countries.
+    These are the different countries that resources can be associated with. This is currently the list of UN member countries.
 
 - ## Languages
 

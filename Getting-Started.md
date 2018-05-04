@@ -10,6 +10,8 @@ There are many different ways to set up a production PostgreSQL server depending
 
 It is recommended that you use your operating system's package manager to install PostgreSQL (it should be at least version 9.6), but general-purpose installation instructions can be found on the [official PostgreSQL installation documentation](https://www.postgresql.org/docs/10/static/installation.html).
 
+Below are instructions for installing PostgreSQL on Debian/Ubuntu Linux and Mac OS X.
+
 ### Debian/Ubuntu Linux
 
 Create a file `/etc/apt/sources.list.d/pgdg.list` containing the appropriate line depending upon your distribution:

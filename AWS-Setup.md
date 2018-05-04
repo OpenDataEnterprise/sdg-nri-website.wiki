@@ -1,24 +1,24 @@
-# Setup Overview
+## Setup Overview
 
 The setup for the project is fairly straightforward and simple, with an intentional eye toward minimizing the amount of services utilized.
 
-- ## EC2 (Elastic Compute Cloud)
+- ### EC2 (Elastic Compute Cloud)
 
     The UN SDG National Reporting Initiative's API is hosted through EC2.
 
-- ## RDS (Relational Database Service)
+- ### RDS (Relational Database Service)
 
     The PostgreSQL database for the UN SDG National Reporting Initiative is hosted through RDS.
 
-- ## S3 (Simple Storage Service)
+- ### S3 (Simple Storage Service)
 
     S3 is used to house uploaded images, configurations used in automated builds, and automated backups.
 
-- ## SES (Simple Email Service)
+- ### SES (Simple Email Service)
 
     SES is used to send data from submitted forms to the proper recipients for review.
 
-# Security Groups
+## Security Groups
 
 There are three security groups for this project:
 
@@ -34,6 +34,8 @@ There are three security groups for this project:
 
     This security group is for Jenkins instances. Only web traffic is allowed.
 
-# IAM Roles
+## IAM Roles
 
-This project does not use IAM users, but instead relies upon IAM roles. The `sdg-nri-web` role is assigned to API instances, and any permissions policies should be attached to that role.
+This project relies upon IAM roles (not IAM users) to manage credentials in accordance with best practices. IAM roles simplify the provisioning of AWS credentials and reduce the potential for leaking secrets.
+
+The `sdg-nri-web` role is assigned to API instances, and any permissions policies should be attached to that role.
