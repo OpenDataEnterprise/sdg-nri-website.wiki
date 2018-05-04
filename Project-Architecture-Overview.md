@@ -1,4 +1,4 @@
-The SDG National Reporting Initiative website utilizes several technical tools, services, and platforms.
+The SDG National Reporting Initiative website utilizes several technical tools, services, and platforms. This section is provides an overview of the different parts of the project's infrastructure.
 
 ## Front End
 
