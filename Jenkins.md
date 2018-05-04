@@ -1,8 +1,12 @@
-# Introduction
+## Introduction
 
-Jenkins is used to automatically deploy production changes to the API and also run periodic automated tasks such as backing up the database.
+[Jenkins](https://jenkins.io/) is an automation server. Although commonly thought of as a CI/CD (continuous integration/continuous deployment) solution, Jenkins can automate nearly any task.
 
-# Jobs Overview
+For the UN SDG National Reporting Initiative, Jenkins is used to automatically build and deploy the API to production, as well as run certain periodic tasks such as backing up the database.
+
+## Jobs Overview
+
+This section provides a quick overview of Jenkins jobs (i.e. defined automated tasks) that currently run.
 
 ## `jenkins-backup`
 

@@ -1,5 +1,3 @@
-# Introduction
-
 ## Logging in
 
 To access the admin panel, first you'll need to log in to [Forest](https://app.forestadmin.com/).
@@ -32,34 +30,8 @@ Simply fill out the form fields and then select the `Create` button in the botto
 
 ![](images/forest-ui-create-record.jpg)
 
-## Editing the interface
+## Caveats and Limitations
 
-The Forest interface is very customizable and the list of ways in which it can be customized are beyond the scope of this document. However, if you need to edit a format or layout, the best bet is to activate the `Layout editor` from the bottom of the sidebar menu.
-
-![](images/forest-ui-sidebar-layout-editor.jpg)
-
-### Reordering
-
-If you notice orange dashed borders around listed items, you can most likely select and drag these items to reorder them. There will also usually be a checkbox to hide or reveal an element on the interface.
-
-![](images/forest-ui-reordering.jpg)
-
-### Configuration
-
-When the layout editor is active, you will frequently see an orange cog icon. Selecting it should reveal more customization options depending upon the context.
-
-![](images/forest-ui-cog-icon.jpg)
-
-### Changing the number of records per page
-
-All data from tables will be returned in pages. The number of records per page can be configured in the layout editor for the table view, via the records-per-page indicator in the bottom-right corner of the screen.
-
-![](images/forest-ui-layout-editor.jpg)
-
-### Adding segments
-
-A segment in Forest is essentially a filtered view on a table. Segments are purely a convenience so that you don't have to recreate filters you may have to use often.
-
-To create a segment, activate the layout editor and select the orange cog icon for the table you wish to edit. When the table settings appear, select `Segments`, then `New Segment`.
-
-Once you have defined the filter for the segment, the segment should appear as an option under the name of the table the segment belongs to.
+* Forest is meant to provide an interface for managing project data. It is not meant specifically for editing content on the website.
+* The technologies underlying Forest do not fully support some of the more specific PostgreSQL features used by the project, and as such, Forest may potentially run into issues when fetching data under certain circumstances.
+* Unfortunately, the list of field editing widgets is currently somewhat limited and cannot be customized.

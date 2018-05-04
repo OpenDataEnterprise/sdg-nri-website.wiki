@@ -59,7 +59,6 @@ The user documentation section provides how-to guidance for managing project con
 ### Managing Website Content
 
 * [Forestry.io Interface Overview](Forestry.io-Interface-Overview)
-* [Forestry.io Caveats and Limitations](Forestry.io-Caveats-and-Limitations)
 
 ### Managing Project Data
 
@@ -67,7 +66,7 @@ The user documentation section provides how-to guidance for managing project con
 * [Forest Collections Overview](Forest-Collections-Overview)
 * [Forest Managing Resources](Forest-Managing-Resources)
 * [Forest Reviewing Resource Submissions](Forest-Reviewing-Resource-Submissions)
-* [Forest Caveats and Limitations](Forest-Caveats-and-Limitations)
+* [Forest News and Events](Forest-News-and-Events)
 
 ## Project Transfer Documentation
 

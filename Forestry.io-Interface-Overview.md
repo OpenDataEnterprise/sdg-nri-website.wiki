@@ -49,3 +49,10 @@ You can discard unsaved changes by selecting the document status indicator above
 In order to finalize and commit your changes, select the `Publish` button.
 
 This will commit your changes to GitHub and trigger any automated builds.
+
+## Caveats and Limitations
+
+* Forestry is only meant to allow access to edit content and markup on Jekyll pages.
+* Jekyll _includes_ and _templates_ cannot be directly edited through Forestry.
+* Styling and scripting cannot be directly edited through Forestry.
+* Forestry cannot be used to manage database information.
