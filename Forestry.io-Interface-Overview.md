@@ -1,4 +1,6 @@
-# Introduction
+## Introduction
+
+[Forestry](https://forestry.io/) is a CMS interface for static-sites. It is used to provide a user-friendly interface for editing content on the UN SDG National Reporting Initiative website.
 
 ## Logging in
 
@@ -52,6 +54,7 @@ This will commit your changes to GitHub and trigger any automated builds.
 
 ## Caveats and Limitations
 
+* **Important Note:** You may have noticed a `Data` section in the sidebar. Please refrain from editing any of these files via Forestry.
 * Forestry is only meant to allow access to edit content and markup on Jekyll pages.
 * Jekyll _includes_ and _templates_ cannot be directly edited through Forestry.
 * Styling and scripting cannot be directly edited through Forestry.

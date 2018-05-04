@@ -44,6 +44,6 @@ Currently, [data files](https://jekyllrb.com/docs/datafiles/) are used to popula
 * Jekyll configuration YAML files reside under the root directory and begin with `_config`.
 * JavaScript configurations reside under `_app/config`.
 * The [npm](https://www.npmjs.com/) scripts and packages used to prepare the site assets should be specified in `package.json` under the root directory.
-* The [Webpack](https://webpack.js.org/) configurations for preparing scripts are under the root directory in `webpack.config.js`.
-* The Webpack configurations for preparing styles are under the root directory in `webpack.sass.js`.
-* The [Autoprefixer](https://github.com/postcss/autoprefixer) configurations are under the root directory in the [PostCSS](https://github.com/postcss/postcss) configuration file `postcss.config.js` .
+* The [webpack](https://webpack.js.org/) configurations for preparing scripts are under the root directory in `webpack.config.js`.
+* The webpack configurations for preparing styles are under the root directory in `webpack.sass.js`.
+* The [Autoprefixer](https://github.com/postcss/autoprefixer) configurations are under the root directory in the [PostCSS](https://github.com/postcss/postcss) configuration file `postcss.config.js`.

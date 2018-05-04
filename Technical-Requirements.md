@@ -36,7 +36,7 @@ You will also require a [PostgreSQL](https://www.postgresql.org/) database (vers
 
 Since the API is integrated with [Forest](https://forestadmin.com/), it is recommended that you have a Forest account.
 
-### AWS (Amazon Web Services)
+## AWS (Amazon Web Services) Dependencies
 
 Although the project currently makes use of [AWS](https://aws.amazon.com/) for much of its production infrastructure, the services that the application truly relies upon are:
 

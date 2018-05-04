@@ -1,3 +1,7 @@
+## Introduction
+
+[Forest](https://forestadmin.com/) is an SaaS (Software as a Service) admin panel that provides an easy-to-set-up interface for users to interact with their databases.
+
 ## Logging in
 
 To access the admin panel, first you'll need to log in to [Forest](https://app.forestadmin.com/).
