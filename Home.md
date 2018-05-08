@@ -7,7 +7,7 @@ The SDG National Reporting Initiative website facilitates greater information-sh
 ## Common Scenarios
 
 - Editing page content: See [Forestry.io Interface Overview](Forestry.io-Interface-Overview)
-- Editing page template: See [Website Jekyll Overview](Website-Jekyll-Overview)
+- Editing page template: See **Templates** under [Website Jekyll Overview](Website-Jekyll-Overview)
 - Editing page styling: See [Website Sass Overview](Website-Sass-Overview)
 - Editing website JavaScript: See [Website JavaScript Overview](Website-JavaScript-Overview)
 - Changing database schema: See [Database Migrations](Database-Migrations)
