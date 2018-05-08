@@ -1,6 +1,4 @@
-# Introduction
-
-## Editing resources
+## Editing a Resource
 
 We will use the process for editing a resource record as an example. You should be able to view all resources under `Data` > `Resources`.
 
@@ -36,7 +34,7 @@ When you notice the option you want to select, select the option and then select
 
 If you are unsure of the language you want, or the option you wanted does not appear in the drop-down menu, you may check the `Languages` table to see which options exist.
 
-## Publishing resources
+## Publishing Resources
 
 For certain types of data (i.e. resources, news items, and events), the API is set to **only** return resources that have their `publish` field set to `true`. This means that in order for a resource, news item, or event to display on the website, its `publish` field **must** be set to `true`.
 
@@ -44,7 +42,19 @@ The resulting value for the `publish` field should appear like this:
 
 ![](images/forest-ui-publish.jpg)
 
-## Setting a featured image
+## Removing a Resource
+
+From the collection table view for `Resources`, use the checkboxes on the side to select which records you would like to delete.
+
+Once you have selected those records, select the `Actions` button in the upper-right corner of the screen. A menu should appear with the option to `Delete` those records.
+
+![](images/forest-ui-delete-resource.jpg)
+
+This `Action` button also exists when viewing the details for a record, and you may delete a single record from there.
+
+![](images/forest-ui-resource-details-delete.jpg)
+
+## Setting a Featured Image
 
 When editing a resource, select the field labeled `Image URL`. If an image is already set, simply select the image to bring up the file upload interface. Otherwise, select the blank box that says `Upload a file`, which should bring up file select controls to allow you to select an image from your computer.
 
