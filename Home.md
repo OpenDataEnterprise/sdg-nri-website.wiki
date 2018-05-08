@@ -4,6 +4,16 @@ This wiki houses project documentation for the [SDG National Reporting Initiativ
 
 The SDG National Reporting Initiative website facilitates greater information-sharing on SDG reporting between international, regional, and local communities.
 
+## Common Scenarios
+
+- Editing page content: See [Forestry.io Interface Overview](Forestry.io-Interface-Overview)
+- Editing page template: See [Website Jekyll Overview](Website-Jekyll-Overview)
+- Editing page styling: See [Website Sass Overview](Website-Sass-Overview)
+- Editing website JavaScript: See [Website JavaScript Overview](Website-JavaScript-Overview)
+- Changing database schema: See [Database Migrations](Database-Migrations)
+- Updating the API: Please familiarize yourself with the entire **API** section under **Technical Documentation**
+- Updating website images: Please see **Graphics and Icons** under [Website File and Directory Organization](Website-File-and-Directory-Organization) or **Setting a featured image** under [Forest Managing Resources](Forest-Managing-Resources)
+
 ## Technical Documentation
 
 The technical documentation section provides guidance for developers to help maintain project infrastructure.
@@ -68,16 +78,6 @@ The user documentation section provides how-to guidance for managing project con
 - [Forest Managing Resources](Forest-Managing-Resources)
 - [Forest Reviewing Resource Submissions](Forest-Reviewing-Resource-Submissions)
 - [Forest News and Events](Forest-News-and-Events)
-
-## Common Scenarios
-
-- Editing page content: See [Forestry.io Interface Overview](Forestry.io-Interface-Overview)
-- Editing page template: See [Website Jekyll Overview](Website-Jekyll-Overview)
-- Editing page styling: See [Website Sass Overview](Website-Sass-Overview)
-- Editing website JavaScript: See [Website JavaScript Overview](Website-JavaScript-Overview)
-- Changing database schema: See [Database Migrations](Database-Migrations)
-- Updating the API: Please familiarize yourself with the entire **API** section under **Technical Documentation**
-- Updating website images: Please see **Graphics and Icons** under [Website File and Directory Organization](Website-File-and-Directory-Organization) or **Setting a featured image** under [Forest Managing Resources](Forest-Managing-Resources)
 
 ## Project Transfer Documentation
 
