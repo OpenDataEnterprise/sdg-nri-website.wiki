@@ -1,5 +1,9 @@
 The SDG National Reporting Initiative website utilizes several technical tools, services, and platforms. This section is provides an overview of the different parts of the project's infrastructure.
 
+The following is a quick overview diagram.
+
+![](images/system-overview.png)
+
 ## Front End
 
 ### SDG National Reporting Initiative Website
@@ -24,7 +28,7 @@ The internal API (application programming interface) that powers the website is 
 
 [Forest](https://www.forestadmin.com/) is used to provide an administrative dashboard for managing data within the PostgreSQL database.
 
-### Netlify
+### Website Hosting
 
 [Netlify](https://www.netlify.com/) is used to host the website and its assets, as well as handle the automated build and deployment process for the website.
 
@@ -41,10 +45,10 @@ A number of services from AWS are utilized to provide the necessary infrastructu
 
 For more detailed information, please see [AWS Setup](AWS-Setup).
 
-### Ansible
+### Provisioning
 
 [Ansible](https://www.ansible.com/) is used to automate server provisioning. This eliminates the manual effort required to replicate or restore technical infrastructure.
 
-### Jenkins
+### CI/CD and Automated Task Running
 
-[Jenkins](https://jenkins.io/) is a CI (continuous integration) server primarily used to run automatically triggered application builds and deployments. However, Jenkins is very flexible and can be extended to automate the running of many types of tasks.
+[Jenkins](https://jenkins.io/) is a CI/CD (continuous integration/continuous deployment) server primarily used to run automatically triggered application builds and deployments. However, Jenkins is very flexible and can be extended to automate the running of many types of tasks.
