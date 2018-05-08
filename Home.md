@@ -49,7 +49,7 @@ The technical documentation section provides guidance for developers to help mai
 
 * [Ansible](Ansible)
 
-### Continuous Integration/Continuous Deployment
+### CI/CD and Automated Task Running
 
 * [Jenkins](Jenkins)
 
