@@ -2,6 +2,8 @@
 
 ## SDG National Reporting Initiative
 
+[[Project Pages Overview]]
+
 [[Project Architecture Overview]]
 
 [[Technical Requirements]]
@@ -40,7 +42,7 @@
 
 [[API Form Handling]]
 
-## Netlify
+## Website Hosting
 
 [[Netlify Overview]]
 
@@ -48,23 +50,19 @@
 
 [[AWS Setup]]
 
-## Ansible
+## Provisioning
 
 [[Ansible]]
 
-## Jenkins
+## CI/CD and Automated Task Running
 
 [[Jenkins]]
 
-# Administrative Documentation
+# User Documentation
 
 ## Forestry.io
 
 [[Forestry.io Interface Overview]]
-
-[[Forestry.io How to Manage Content]]
-
-[[Forestry.io Caveats and Limitations]]
 
 ## Forest
 
@@ -76,8 +74,8 @@
 
 [[Forest Reviewing Resource Submissions]]
 
-[[Forest Caveats and Limitations]]
+[[Forest News and Events]]
 
-# Transfer Documentation
+# Project Transfer Documentation
 
 [[Handoff Guide]]
