@@ -11,7 +11,7 @@ The SDG National Reporting Initiative website facilitates greater information-sh
 - Editing page styling: See [Website Sass Overview](Website-Sass-Overview)
 - Editing website JavaScript: See [Website JavaScript Overview](Website-JavaScript-Overview)
 - Changing database schema: See [Database Migrations](Database-Migrations)
-- Updating the API: Please familiarize yourself with the entire **API** section under [**Technical Documentation**](#technical-documentation)
+- Updating the API: Please familiarize yourself with the entire **API** section under **Technical Documentation** below
 - Updating website images: Please see **Graphics and Icons** under [Website File and Directory Organization](Website-File-and-Directory-Organization) or **Setting a featured image** under [Forest Managing Resources](Forest-Managing-Resources)
 
 ## Technical Documentation
