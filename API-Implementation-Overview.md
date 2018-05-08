@@ -24,6 +24,6 @@ The models should be located under the `models/` directory. These models should 
 
 ## Internal API
 
-The internal API endpoints are defined under `routes/api/v1/`.
+The internal API endpoints that the website interacts with are defined under `routes/api/v1/`.
 
 [`express-validator`](https://github.com/ctavan/express-validator) is used to provide parameter validation.

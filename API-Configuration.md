@@ -1,5 +1,7 @@
 ### `.env` Configuration File
 
+The `.env` file provides important configuration data that the API needs to operate as environment variables.
+
 For further information on PostgreSQL environment variables, please see the [official documentation](https://www.postgresql.org/docs/10/static/libpq-envars.html).
 
 * `DATABASE_URL`: To understand how to construct a value for this configuration variable, please refer to the [libpq connection string documentation](https://www.postgresql.org/docs/current/static/libpq-connect.html#LIBPQ-CONNSTRING).
