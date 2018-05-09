@@ -10,6 +10,7 @@ When handing off the project to another organization, these are the following st
 - Transfer Netlify account ownership
 - Transfer Forest account ownership
 - Transfer Forestry account ownership
+- Transfer Google Analytics account ownership
 - Verify new email domain for AWS SES
 - Update API configurations
 
@@ -72,6 +73,26 @@ First, [authenticate with Forestry](https://app.forestry.io/login). This should 
 ![](images/forestry-ui-account-menu.jpg)
 
 In the `Account Details` panel, there should be a button labeled `Edit details` which opens another dropdown menu allowing you to edit various account details. From here, you can edit the account details to match the new organization.
+
+## Transferring Google Analytics Account
+
+You must first have access to a Google account that is designated as an administrator (with user management permissions) for the SDG National Reporting Initiative Analytics account. Once you have access to such and account, go to [https://analytics.google.com/analytics/web/](https://analytics.google.com/analytics/web/) and select the SDG National Reporting Initiative account if it is not already active.
+
+![](images/ga-account-select.jpg)
+
+From the `Home` panel for the SDG National Reporting Initiative account, select `Admin` from the left-hand sidebar. Make sure that the `Admin` tab is active in the `Admin` panel, then select `User Management` (verify that the SDG National Reporting Initiative is the active account in the dropdown above).
+
+![](images/ga-admin-user-management.jpg)
+
+When the `User Management` panel appears, there should be a plus-symbol in the upper-right corner of the panel. Select the icon to open a context menu and select the `Add new users` option when it appears.
+
+![](images/ga-add-user.jpg)
+
+This should open the `Add permissions` panel where you enter the email address of the Google account you wish to transfer complete control to; make sure that **all** of the permissions are enabled by selecting all of the checkboxes under `Permissions`. Once the email address has been provided and all of the permissions are checked, select the `Add` button in the upper-right corner to complete the changes.
+
+![](images/ga-add-permissions.jpg)
+
+The new organization's administrator account now has the access to remove other Google accounts associated with the Analytics account.
 
 ## Email Services
 

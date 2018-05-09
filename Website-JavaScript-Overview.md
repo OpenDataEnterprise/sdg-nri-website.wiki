@@ -20,6 +20,12 @@ Each page that requires some JavaScript functionality (not every page does) has 
 
 The `utility.js` script provides a centralized file for general helper functions that don't neatly fit into the code for any particular page, or that may be used in multiple pages.
 
+## Configuration
+
+If you need to add configurations to be made available to various scripts, you should use the `config` object made available by the environment-specific configuration scripts under `_app/config`.
+
+Which environment's configuration script is used when building the website is controlled via the environment variable `NODE_ENV` when calling webpack. Please examine the npm scripts in `package.json` for different examples of usage involving setting values for `NODE_ENV`.
+
 ## Vue Components
 
 The SDG National Reporting Initiative website uses [single file Vue.js components](https://vuejs.org/v2/guide/single-file-components.html), which define [Vue components](https://vuejs.org/v2/guide/components.html) with styling, markup, and scripting all in one self-contained file. These files should be located under `_app/vue`. The project does use these files to define component markup and scripting, but styling remains centralized under `_app/sass`.
