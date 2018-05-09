@@ -3,6 +3,8 @@ The build process for the SDG National Reporting Initiative can be broken down i
 1. Processing assets via a combination of [npm scripts](https://docs.npmjs.com/misc/scripts) and [Webpack](https://webpack.js.org/).
 2. Building pages via [Jekyll](https://jekyllrb.com/).
 
+**Note:** [Netlify](Netlify-Overview) is configured to automatically build the production and staging websites when it detects changes to the website's GitHub repository, so no manual builds should be necessary. The process is only being outlined for informative purposes, or if you are setting up a local development environment.
+
 ## Configuration Files
 
 Configurations to be used with webpack in compiling the JavaScript should be in `_app/config` (e.g. `_app/config/development.js`).

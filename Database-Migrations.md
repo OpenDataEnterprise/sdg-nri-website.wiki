@@ -1,10 +1,14 @@
 ## Overview
 
+**Important Note:** _It is highly unlikely that you will require a schema change in the course of maintaining this project. However, if one is required, this page is meant to provide guidance on the process of managing those changes._
+
+_Schema changes should only be undertaken with care and with the proper expertise on-hand. Any parts of the website and API that rely on schema being modified are liable to break and must be updated accordingly._
+
+_All changes to the project database schema should be managed via `pg-migrator` and migration scripts. **DO NOT EDIT THE PRODUCTION SCHEMA DIRECTLY.**_
+
 This project uses [`pg-migrator`](https://www.npmjs.com/package/pg-migrator) as a lightweight tool to manage schema migrations for PostgreSQL.
 
 The official documentation goes into greater detail about how to use `pg-migrator` and write migration scripts. All of the migration scripts simply use SQL - there's no special syntax required.
-
-**Important Note:** All changes to the project database schema should be managed via `pg-migrator` and migration scripts. **DO NOT EDIT THE PRODUCTION SCHEMA DIRECTLY.**
 
 ## Conventions
 
