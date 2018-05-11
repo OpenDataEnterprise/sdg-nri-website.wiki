@@ -20,6 +20,8 @@
 
 [[Website JavaScript Overview]]
 
+[[Website Google Analytics]]
+
 [[Website Build Process]]
 
 [[Website File and Directory Organization]]
@@ -60,11 +62,11 @@
 
 # User Documentation
 
-## Forestry.io
+## Managing Website Content
 
 [[Forestry.io Interface Overview]]
 
-## Forest
+## Managing Project Data
 
 [[Forest Interface Overview]]
 
@@ -75,6 +77,10 @@
 [[Forest Reviewing Resource Submissions]]
 
 [[Forest News and Events]]
+
+## Analytics
+
+[[Google Analytics]]
 
 # Project Transfer Documentation
 
