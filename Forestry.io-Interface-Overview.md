@@ -4,7 +4,9 @@
 
 ## Logging in
 
-Log in to Forestry at [https://app.forestry.io/login](https://app.forestry.io/login).
+Log in to Forestry at [https://app.forestry.io/login](https://app.forestry.io/login) using the project's credentials.
+
+**Note:** If you do not have access to the Forestry.io account that has already been set up for this project, creating a new Forestry.io account with access to the website's repository will require a GitHub account with administrative privileges on that repository. Setting up a site with Forestry.io can be found in their [official documentation](https://forestry.io/docs/quickstart/setup-site/).
 
 Once you have successfully authenticated, you should be redirected to the site menu. Go ahead and select `www.sdgreporting.org`.
 
