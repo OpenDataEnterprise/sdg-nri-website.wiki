@@ -6,6 +6,8 @@
 
 To access the admin panel, first you'll need to log in to [Forest](https://app.forestadmin.com/).
 
+**Note:** If you do not have an account, an existing administrator will need to invite you to join a project team.
+
 Once you authenticate with Forest, the project selection screen should appear. Select the SDG National Reporting Initiative project.
 
 ![](images/forest-ui-project-selection.jpg)
