@@ -79,6 +79,7 @@ The user documentation section provides how-to guidance for managing project con
 - [Forest Managing Resources](Forest-Managing-Resources)
 - [Forest Reviewing Resource Submissions](Forest-Reviewing-Resource-Submissions)
 - [Forest News and Events](Forest-News-and-Events)
+- [Forest Users and Teams](Forest-Users-and-Teams)
 
 ### Analytics
 
