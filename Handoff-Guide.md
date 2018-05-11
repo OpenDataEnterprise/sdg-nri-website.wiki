@@ -1,5 +1,13 @@
 # Handoff Guide
 
+## Prerequisites
+
+The following are required to follow the steps outlined in this guide.
+
+- An email address from the new organization to transfer account registrations to.
+- An email address from the new organization to receive form submission emails from the website.
+- A GitHub organization account for the new organization to transfer repository ownership to.
+
 ## Transferring Repositories and Accounts
 
 When handing off the project to another organization, these are the following steps that need to be taken:
