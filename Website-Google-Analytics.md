@@ -8,4 +8,4 @@ Within each configuration file, you will see a configuration object named `confi
 
 Please read the [official Google Analytics documentation on implementing event tracking](https://developers.google.com/analytics/devguides/collection/analyticsjs/events) for detailed guidance.
 
-The only events being tracked are resource link clicks. This is performed using the `trackResource` method for the `resource-list` Vue component defined in `_app/vue/resource-list.vue`.
+The only events being tracked are resource link clicks. This is performed using the `trackResource` method for the `resource-list` Vue component. You can find these defined in `_app/vue/resource-list.vue`.
