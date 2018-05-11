@@ -78,6 +78,8 @@
 
 [[Forest News and Events]]
 
+[[Forest Users and Teams]]
+
 ## Analytics
 
 [[Google Analytics]]
