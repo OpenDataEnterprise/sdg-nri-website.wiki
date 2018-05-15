@@ -28,14 +28,6 @@ This should give you a view of the configured data tables. Records for each tabl
 
 The search bar at the top also allows you to more directly search for a particular record, or create a filter on the current table.
 
-### Creating new records
-
-From any collection view, there should be a green button with a plus icon in the upper-right corner. Select the button to open the form to create a new record in the current collection.
-
-Simply fill out the form fields and then select the `Create` button in the bottom-right corner to submit your changes, or `Discard` to cancel the form.
-
-![](images/forest-ui-create-record.jpg)
-
 ## Caveats and Limitations
 
 * Forest is meant to provide an interface for managing project data. It is not meant specifically for editing content on the website.
