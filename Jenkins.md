@@ -4,6 +4,8 @@
 
 For the UN SDG National Reporting Initiative, Jenkins is used to automatically build and deploy the API to production, as well as run certain periodic tasks such as backing up the database.
 
+Please see the section on [[AWS Setup]] if you're having trouble with AWS permissions when running jobs.
+
 ## Jobs Overview
 
 This section provides a quick overview of Jenkins jobs (i.e. defined automated tasks) that currently run.
