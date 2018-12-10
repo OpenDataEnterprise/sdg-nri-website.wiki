@@ -1,6 +1,6 @@
 ## Setup Overview
 
-The setup for the project is fairly straightforward and simple, with an intentional eye toward minimizing the amount of services utilized.
+The setup for the project is fairly straightforward and simple, with an intentional eye toward minimizing the amount of services utilized. There is a separate AWS account specifically for housing all of the SDG National Reporting Initiative assets.
 
 - ### EC2 (Elastic Compute Cloud)
 
@@ -38,4 +38,4 @@ There are three security groups for this project:
 
 This project relies upon IAM roles (not IAM users) to manage credentials in accordance with best practices. IAM roles simplify the provisioning of AWS credentials and reduce the potential for leaking secrets.
 
-The `sdg-nri-web` role is assigned to API instances, and any permissions policies should be attached to that role.
+The `sdg-nri-web` role is assigned to API instances, and any permissions policies should be attached to that role in the IAM console. Currently, the Jenkins permissions policy is also attached to this role, so if you have issues with access when running jobs, please check with this role first.
